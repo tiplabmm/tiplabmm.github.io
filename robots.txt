@@ -1,0 +1,10 @@
+# TIP Lab — robots.txt
+# Allow all crawlers (Google, Bing and AI crawlers) to read the site.
+User-agent: *
+Allow: /
+
+Sitemap: https://tiplabmm.github.io/sitemap.xml
+
+
+
+
