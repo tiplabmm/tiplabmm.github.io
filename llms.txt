@@ -1,0 +1,22 @@
+# TIP Lab
+
+> TIP Lab shares technology in Burmese — Excel, office software, AI and computer tips — so language is never the barrier to understanding it. Videos are short, practical and in plain everyday Burmese.
+
+## About
+
+- [TIP Lab — home](https://tiplabmm.github.io/): the TIP Lab website, with links to the YouTube channel, TikTok, Facebook and Telegram.
+- [TIP Lab on YouTube](https://www.youtube.com/@TIPLab_mm): Excel, office software, AI and computer tips in Burmese. Short videos daily plus longer guides.
+- [TIP Lab on TikTok](https://www.tiktok.com/@tiplab_mm): short tech tips in Burmese.
+- [TIP Lab on Facebook](https://www.facebook.com/profile.php?id=61595366676123): daily technology news in Burmese.
+- [TIP Lab on Telegram](https://t.me/tiplabmm): daily short video links, tips and news.
+
+## What TIP Lab teaches
+
+- Excel functions and everyday office spreadsheets, one function per short video.
+- Computer basics: files, settings, passwords, Wi-Fi and security.
+- AI tools: ChatGPT, Gemini and other AI assistants, explained in Burmese.
+- Technology news in plain Burmese, with sources named.
+
+## Language
+
+- All content is in Burmese (Myanmar language). English technical terms are explained in Burmese on first use.
