@@ -1,0 +1,20 @@
+{
+  "name": "မြန်မာ့ဗေဒင် တွက်ချက်စက်",
+  "short_name": "မြန်မာ့ဗေဒင်",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#d97706",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

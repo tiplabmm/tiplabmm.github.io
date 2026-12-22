@@ -1,88 +1,1400 @@
 <!DOCTYPE html>
 <html lang="my">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="TIP Lab — Excel, Google Sheets, AI နဲ့ ကွန်ပျူတာ နည်းပညာတွေကို မြန်မာလို လွယ်လွယ်ကူကူ မျှဝေပေးနေတဲ့ channel ပါ။ Shorts တွေ ဒီမှာ စုစည်းထားပါတယ်။">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';">
-<meta name="referrer" content="strict-origin-when-cross-origin">
-<meta http-equiv="X-Content-Type-Options" content="nosniff">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="TIP Lab">
-<meta property="og:title" content="TIP Lab — Work Smarter, Not Harder!">
-<meta property="og:description" content="Excel, Google Sheets, AI နဲ့ ကွန်ပျူတာ နည်းပညာတွေကို မြန်မာလို မျှဝေပေးနေပါတယ်။">
-<meta property="og:url" content="https://tiplab-mm.github.io/">
-<meta property="og:image" content="https://tiplab-mm.github.io/og-image.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="TIP Lab — Work Smarter, Not Harder!">
-<meta name="twitter:description" content="Excel, Google Sheets, AI နဲ့ ကွန်ပျူတာ နည်းပညာတွေကို မြန်မာလို မျှဝေပေးနေပါတယ်။">
-<meta name="twitter:image" content="https://tiplab-mm.github.io/og-image.jpg">
-<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
-<link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
-<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-<title>TIP Lab — Work Smarter, Not Harder!</title>
-<style>
-  * { margin:0; padding:0; box-sizing:border-box; }
-  body { font-family: "Segoe UI", "Myanmar Text", "Noto Sans Myanmar", sans-serif; background:#07182b; color:#eaf2f8; line-height:1.7; }
-  .hero { text-align:center; padding:26px 0 30px; background:linear-gradient(160deg,#0a213d 0%,#07182b 60%,#0a2e26 100%); border-bottom:3px solid #f5b90d; }
-  .hero-logo { width:100%; max-width:900px; height:auto; display:block; margin:0 auto; }
-  .tagline { margin-top:14px; padding:0 16px; font-size:19px; color:#ffd95e; font-weight:600; }
-  .intro { max-width:640px; margin:18px auto 0; padding:0 18px; font-size:16.5px; color:#cfdeeb; }
-  .wrap { max-width:680px; margin:0 auto; padding:28px 18px 10px; }
-  h2 { font-size:21px; color:#f5b90d; margin:26px 0 12px; }
-  .btns { display:flex; flex-direction:column; gap:14px; margin-top:8px; }
-  .btn { display:flex; align-items:center; gap:14px; text-decoration:none; color:#fff; padding:16px 20px; border-radius:14px; font-size:18px; font-weight:700; transition:transform .08s ease, box-shadow .08s ease; }
-  .btn small { display:block; font-weight:400; font-size:13.5px; opacity:.85; }
-  .yt { background:linear-gradient(180deg,#e84040 0%,#c81e1e 55%,#a31313 100%); box-shadow:0 6px 0 #6d0b0b, 0 14px 24px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.4), inset 0 -2px 0 rgba(0,0,0,.25); }
-  .tk { background:linear-gradient(180deg,#2a2f3f 0%,#161823 55%,#0c0e15 100%); border:1px solid #3d4b5c; box-shadow:0 6px 0 #04060a, 0 14px 24px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.25), inset 0 -2px 0 rgba(0,0,0,.3); }
-  .fb { background:linear-gradient(180deg,#3f8bf5 0%,#1463d8 55%,#0f4fb4 100%); box-shadow:0 6px 0 #0a357c, 0 14px 24px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.4), inset 0 -2px 0 rgba(0,0,0,.25); }
-  .tg { background:linear-gradient(180deg,#37aee2 0%,#1e96c8 55%,#1787b8 100%); box-shadow:0 6px 0 #0d5a7d, 0 14px 24px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.4), inset 0 -2px 0 rgba(0,0,0,.25); }
-  .btn:active { transform:translateY(4px); }
-  .yt:active { box-shadow:0 2px 0 #6d0b0b, 0 6px 12px rgba(0,0,0,.4), inset 0 1px 0 rgba(255,255,255,.4); }
-  .tk:active { box-shadow:0 2px 0 #04060a, 0 6px 12px rgba(0,0,0,.4), inset 0 1px 0 rgba(255,255,255,.25); }
-  .fb:active { box-shadow:0 2px 0 #0a357c, 0 6px 12px rgba(0,0,0,.4), inset 0 1px 0 rgba(255,255,255,.4); }
-  .tg:active { box-shadow:0 2px 0 #0d5a7d, 0 6px 12px rgba(0,0,0,.4), inset 0 1px 0 rgba(255,255,255,.4); }
-  .ic { font-size:26px; }
-  .grid { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
-  a.card { display:block; text-decoration:none; color:inherit; background:#0d2440; border:1px solid #1d3d63; border-radius:12px; padding:14px 16px; box-shadow:0 4px 0 #081426, 0 8px 16px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,255,255,.08); transition:transform .08s ease, box-shadow .08s ease; }
-  a.card:active { transform:translateY(3px); box-shadow:0 1px 0 #081426, 0 4px 8px rgba(0,0,0,.3); }
-  a.card .go { display:block; margin-top:8px; font-size:13px; font-weight:700; color:#ffd95e; }
-  .hint { font-size:14px; color:#9db4c8; margin:-4px 0 12px; }
-  .card b { color:#39e6c3; font-size:16.5px; }
-  .card p { font-size:14.5px; color:#b9cbdc; margin-top:4px; }
-  .note { background:#0a2e26; border:1px solid #155e4b; border-radius:12px; padding:16px 18px; font-size:15.5px; color:#d7efe6; }
-  footer { text-align:center; padding:26px 16px 36px; color:#7f97ad; font-size:13.5px; }
-  @media (max-width:520px){ .logo{font-size:40px;} .grid{grid-template-columns:1fr;} }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#d97706">
+  <title>မြန်မာ့ဗေဒင် တွက်ချက်စက် (Myanmar Astrology)</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --bg-elev: #1e293b;
+      --card: rgba(30, 41, 59, 0.88);
+      --card-solid: #1e293b;
+      --border: rgba(245, 158, 11, 0.22);
+      --border-soft: rgba(148, 163, 184, 0.16);
+      --gold: #f59e0b;
+      --gold-light: #fcd34d;
+      --gold-soft: rgba(245, 158, 11, 0.14);
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --dim: #94a3b8;
+      --deva-bg: rgba(16, 185, 129, 0.14);
+      --deva-tx: #6ee7b7;
+      --deva-bd: rgba(16, 185, 129, 0.35);
+      --manussa-bg: rgba(56, 189, 248, 0.14);
+      --manussa-tx: #7dd3fc;
+      --manussa-bd: rgba(56, 189, 248, 0.35);
+      --rakkhasa-bg: rgba(244, 63, 94, 0.14);
+      --rakkhasa-tx: #fda4af;
+      --rakkhasa-bd: rgba(244, 63, 94, 0.35);
+      --good: #34d399;
+      --warn: #fbbf24;
+      --bad: #fb7185;
+      --radius: 16px;
+      --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Pyidaungsu", "Myanmar Text", "Padauk", "Noto Sans Myanmar", system-ui, -apple-system, sans-serif;
+      background:
+        radial-gradient(circle at 15% 10%, rgba(245, 158, 11, 0.12), transparent 38%),
+        radial-gradient(circle at 85% 20%, rgba(56, 189, 248, 0.08), transparent 36%),
+        linear-gradient(180deg, #0b1120 0%, #0f172a 55%, #111827 100%);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 20px 16px 56px;
+    }
+
+    header.app-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 20px 22px;
+      border-radius: var(--radius);
+      background: linear-gradient(135deg, rgba(30, 41, 59, 0.96), rgba(15, 23, 42, 0.96));
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      margin-bottom: 18px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .brand-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, #f59e0b, #b45309);
+      color: #fff;
+      font-size: 24px;
+      box-shadow: 0 6px 18px rgba(245, 158, 11, 0.35);
+      flex-shrink: 0;
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: clamp(1.2rem, 2.5vw, 1.55rem);
+      color: var(--gold-light);
+      letter-spacing: 0.2px;
+    }
+
+    .brand p {
+      margin: 2px 0 0;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .header-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .btn {
+      appearance: none;
+      border: 1px solid var(--border-soft);
+      background: rgba(51, 65, 85, 0.7);
+      color: var(--text);
+      padding: 9px 14px;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: transform 0.12s ease, background 0.18s ease, border-color 0.18s ease;
+    }
+    .btn:hover { background: rgba(71, 85, 105, 0.85); border-color: rgba(245, 158, 11, 0.45); }
+    .btn:active { transform: translateY(1px); }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #f59e0b, #d97706);
+      border-color: rgba(252, 211, 77, 0.5);
+      color: #0f172a;
+    }
+    .btn-primary:hover {
+      background: linear-gradient(135deg, #fbbf24, #d97706);
+    }
+
+    .btn-ghost {
+      background: rgba(245, 158, 11, 0.08);
+      border-color: var(--border);
+      color: var(--gold-light);
+    }
+
+    .btn-danger {
+      background: rgba(244, 63, 94, 0.12);
+      border-color: rgba(244, 63, 94, 0.35);
+      color: #fda4af;
+      padding: 5px 10px;
+      font-size: 0.8rem;
+    }
+    .btn-sm {
+      padding: 6px 10px;
+      font-size: 0.82rem;
+      border-radius: 8px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow);
+      margin-bottom: 18px;
+      backdrop-filter: blur(8px);
+    }
+
+    .card-gold { border-color: var(--border); }
+
+    .card-title {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin: 0 0 14px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .card-title h2 {
+      margin: 0;
+      font-size: 1.12rem;
+      color: var(--gold-light);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .subtitle {
+      font-size: 0.84rem;
+      color: var(--dim);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 12px;
+      align-items: end;
+    }
+
+    label.field {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    input[type="text"],
+    input[type="date"],
+    input[type="time"],
+    select {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid rgba(148, 163, 184, 0.28);
+      background: rgba(15, 23, 42, 0.85);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.94rem;
+      outline: none;
+      transition: border-color 0.16s ease;
+    }
+    input:focus, select:focus {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.15);
+    }
+
+    .form-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .summary-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .stat-box {
+      background: rgba(15, 23, 42, 0.72);
+      border: 1px solid var(--border-soft);
+      border-radius: 14px;
+      padding: 14px;
+    }
+    .stat-box .k {
+      font-size: 0.78rem;
+      color: var(--dim);
+      margin-bottom: 3px;
+    }
+    .stat-box .v {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--gold-light);
+    }
+    .stat-box .s {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 18px;
+    }
+
+    /* Mahabote 3x3 */
+    .mahabote-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin: 10px 0 14px;
+    }
+    .m-cell {
+      min-height: 82px;
+      border-radius: 12px;
+      border: 1px solid var(--border-soft);
+      background: rgba(15, 23, 42, 0.65);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 8px 6px;
+      transition: transform 0.15s ease;
+    }
+    .m-cell.empty {
+      background: transparent;
+      border-style: dashed;
+      border-color: rgba(148, 163, 184, 0.14);
+    }
+    .m-cell.active {
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.24), rgba(180, 83, 9, 0.16));
+      border-color: var(--gold);
+      box-shadow: 0 0 0 1px rgba(245, 158, 11, 0.35), 0 6px 18px rgba(245, 158, 11, 0.18);
+    }
+    .m-house {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    .m-num {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--gold-light);
+      line-height: 1.25;
+    }
+    .m-day {
+      font-size: 0.74rem;
+      color: var(--dim);
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      border: 1px solid var(--border-soft);
+      background: rgba(15, 23, 42, 0.6);
+      color: var(--muted);
+      white-space: nowrap;
+    }
+    .pill-gold { background: var(--gold-soft); border-color: var(--border); color: var(--gold-light); }
+    .pill-deva { background: var(--deva-bg); border-color: var(--deva-bd); color: var(--deva-tx); }
+    .pill-manussa { background: var(--manussa-bg); border-color: var(--manussa-bd); color: var(--manussa-tx); }
+    .pill-rakkhasa { background: var(--rakkhasa-bg); border-color: var(--rakkhasa-bd); color: var(--rakkhasa-tx); }
+    .pill-good { background: rgba(16, 185, 129, 0.14); border-color: rgba(16, 185, 129, 0.35); color: #6ee7b7; }
+    .pill-warn { background: rgba(245, 158, 11, 0.14); border-color: rgba(245, 158, 11, 0.35); color: #fcd34d; }
+    .pill-bad { background: rgba(244, 63, 94, 0.14); border-color: rgba(244, 63, 94, 0.35); color: #fda4af; }
+
+    .info-box {
+      background: rgba(15, 23, 42, 0.6);
+      border: 1px solid var(--border-soft);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .info-box strong { color: var(--text); }
+
+    .step-list {
+      margin: 8px 0 0;
+      padding-left: 18px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+    .step-list li { margin-bottom: 5px; }
+
+    /* Collapsible 27 Nakshatra Toggle */
+    .accordion-toggle {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: rgba(245, 158, 11, 0.08);
+      color: var(--gold-light);
+      font-family: inherit;
+      font-size: 0.92rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.18s ease;
+      margin-top: 14px;
+    }
+    .accordion-toggle:hover { background: rgba(245, 158, 11, 0.15); }
+    .chevron {
+      display: inline-block;
+      transition: transform 0.22s ease;
+      font-size: 0.95rem;
+    }
+    .accordion-toggle.open .chevron { transform: rotate(180deg); }
+
+    .accordion-panel {
+      display: none;
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border-soft);
+    }
+    .accordion-panel.open { display: block; }
+
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .filter-btn {
+      border: 1px solid var(--border-soft);
+      background: rgba(15, 23, 42, 0.72);
+      color: var(--muted);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.8rem;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .filter-btn.active {
+      background: var(--gold-soft);
+      border-color: var(--gold);
+      color: var(--gold-light);
+      font-weight: 700;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      border-radius: 12px;
+      border: 1px solid var(--border-soft);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.86rem;
+      min-width: 560px;
+    }
+    th, td {
+      padding: 9px 11px;
+      text-align: left;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+    }
+    th {
+      background: rgba(15, 23, 42, 0.92);
+      color: var(--gold-light);
+      font-weight: 700;
+    }
+    tr.highlight-row {
+      background: rgba(245, 158, 11, 0.14);
+    }
+    tr.highlight-row td:first-child {
+      border-left: 3px solid var(--gold);
+    }
+
+    /* Janaka Timeline */
+    .janaka-timeline {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      gap: 8px;
+      margin: 14px 0;
+    }
+    .j-stage {
+      border-radius: 12px;
+      border: 1px solid var(--border-soft);
+      background: rgba(15, 23, 42, 0.65);
+      padding: 10px 8px;
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--dim);
+    }
+    .j-stage .rem {
+      font-size: 1rem;
+      font-weight: 800;
+      color: var(--muted);
+    }
+    .j-stage .lbl {
+      margin-top: 3px;
+      font-weight: 600;
+      color: var(--text);
+    }
+    .j-stage.current {
+      border-color: var(--gold);
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.22), rgba(15, 23, 42, 0.85));
+      box-shadow: 0 4px 16px rgba(245, 158, 11, 0.18);
+    }
+    .j-stage.current .rem { color: var(--gold-light); }
+
+    /* Baby Naming */
+    .name-chips {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+      gap: 9px;
+      margin-top: 10px;
+    }
+    .name-chip {
+      border: 1px solid var(--border-soft);
+      background: rgba(15, 23, 42, 0.7);
+      border-radius: 12px;
+      padding: 10px 12px;
+      cursor: pointer;
+      transition: border-color 0.15s ease, transform 0.12s ease;
+    }
+    .name-chip:hover {
+      border-color: var(--gold);
+      transform: translateY(-1px);
+    }
+    .name-chip .nm {
+      font-weight: 700;
+      font-size: 0.96rem;
+      color: var(--text);
+    }
+    .name-chip .mn {
+      font-size: 0.78rem;
+      color: var(--dim);
+      margin-top: 2px;
+    }
+
+    .checker-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 10px;
+    }
+    .checker-row input { flex: 1 1 220px; }
+
+    .syllable-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .syl-card {
+      background: rgba(15, 23, 42, 0.78);
+      border: 1px solid var(--border-soft);
+      border-radius: 10px;
+      padding: 8px 11px;
+      font-size: 0.84rem;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 112px;
+    }
+
+    /* Saved Family List */
+    .family-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 12px;
+    }
+    .family-item {
+      background: rgba(15, 23, 42, 0.72);
+      border: 1px solid var(--border-soft);
+      border-radius: 14px;
+      padding: 13px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .family-item-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+    }
+    .family-name {
+      font-weight: 700;
+      font-size: 0.98rem;
+      color: var(--gold-light);
+    }
+    .family-meta {
+      font-size: 0.8rem;
+      color: var(--dim);
+    }
+    .family-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .family-actions {
+      display: flex;
+      gap: 8px;
+      margin-top: 2px;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--dim);
+      margin-top: 24px;
+    }
+
+    @media print {
+      body { background: #fff; color: #111; }
+      header.app-header, .card, .stat-box, .info-box, .m-cell, .j-stage, .family-item {
+        background: #fff !important;
+        color: #111 !important;
+        border-color: #cbd5e1 !important;
+        box-shadow: none !important;
+      }
+      .header-actions, .form-actions, #saveBtn, .btn-danger, .accordion-toggle { display: none !important; }
+      .card-title h2, .brand h1, .stat-box .v, .m-num, th { color: #92400e !important; }
+      .subtitle, .muted, .k, .s, .m-house, .m-day, .step-list, .info-box { color: #334155 !important; }
+    }
+  </style>
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icon.png">
 </head>
 <body>
-  <div class="hero">
-    <img class="hero-logo" src="logo_full.jpg" alt="TIP Lab — Tech, Innovation, Productivity">
-    <div class="tagline">Work Smarter, Not Harder!</div>
-    <p class="intro">Office Software, AI နဲ့ Computer နည်းပညာတွေကို မြန်မာလို လွယ်လွယ် ရှင်းရှင်း နေ့တိုင်း မျှဝေပေးနေတဲ့ channel ပါ။ ကြည့်ရှုလိုတဲ့ Platform များကို ရွေးချယ်၍ ဝင်ရောက်ကြည့်နိုင်ပါတယ်။</p>
-  </div>
-  <div class="wrap">
-    <h2>ကြည့်ရှု / Follow လုပ်ရန်</h2>
-    <div class="btns">
-      <a class="btn yt" href="https://www.youtube.com/@TIPLab_mm" target="_blank" rel="noopener"><span class="ic">▶️</span><span>YouTube — TIP Lab_mm<small>သင်ခန်းစာ အပြည့်အစုံ + Shorts + XL သင်ခန်းစာများ</small></span></a>
-      <a class="btn tk" href="https://www.tiktok.com/@tiplab_mm" target="_blank" rel="noopener"><span class="ic">🎵</span><span>TikTok — @tiplab_mm<small>နေ့စဉ် အတို သင်ခန်းစာများ (မနက် + ညနေ)</small></span></a>
-      <a class="btn fb" href="https://www.facebook.com/profile.php?id=61595366676123" target="_blank" rel="noopener"><span class="ic">📘</span><span>Facebook — TIP Lab.mm<small>Reels + သင်ခန်းစာ လင့်များ</small></span></a>
-      <a class="btn tg" href="https://t.me/tiplabmm" target="_blank" rel="noopener"><span class="ic">✈️</span><span>Telegram — @tiplabmm<small>နေ့စဉ် Shorts + သင်ခန်းစာ လင့်များ</small></span></a>
+  <div class="container">
+    <header class="app-header">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">✦</div>
+        <div>
+          <h1>မြန်မာ့ဗေဒင် တွက်ချက်စက်</h1>
+          <p>မဟာဘုတ် • အဖွား • သက်ရောက် • လဂ်/နက္ခတ် • ဇနက သင်္ဘောပျက်ကိန်း • ကလေးနာမည်ပေးနည်း</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button class="btn btn-ghost" type="button" onclick="window.print()">🖨️ ပုံနှိပ် / PDF သိမ်းမည်</button>
+      </div>
+    </header>
+
+    <!-- Input Card -->
+    <section class="card card-gold">
+      <div class="card-title">
+        <h2>📝 မွေးသက္ကရာဇ် ထည့်သွင်းရန်</h2>
+        <span class="subtitle">Offline အပြည့်အဝ သုံးနိုင်သည်</span>
+      </div>
+      <div class="form-grid">
+        <label class="field">
+          အမည် (စိတ်ကြိုက်)
+          <input type="text" id="personName" placeholder="ဥပမာ - မောင်မောင် / သားသား">
+        </label>
+        <label class="field">
+          မွေးသက္ကရာဇ်
+          <input type="date" id="birthDate" value="2026-12-26">
+        </label>
+        <label class="field">
+          မွေးချိန် (၂၄ နာရီ)
+          <input type="time" id="birthTime" value="09:30">
+        </label>
+        <label class="field">
+          ပြည်နယ်နှင့် တိုင်းဒေသကြီး (၁၅ ခု)
+          <select id="birthCity" onchange="syncCustomCityFromSelect()">
+            <option value="96.08|မန္တလေးတိုင်းဒေသကြီး" selected>မန္တလေးတိုင်းဒေသကြီး</option>
+            <option value="96.16|ရန်ကုန်တိုင်းဒေသကြီး">ရန်ကုန်တိုင်းဒေသကြီး</option>
+            <option value="96.12|နေပြည်တော် ပြည်ထောင်စုနယ်မြေ">နေပြည်တော် ပြည်ထောင်စုနယ်မြေ</option>
+            <option value="96.48|ပဲခူးတိုင်းဒေသကြီး">ပဲခူးတိုင်းဒေသကြီး</option>
+            <option value="94.73|ဧရာဝတီတိုင်းဒေသကြီး">ဧရာဝတီတိုင်းဒေသကြီး</option>
+            <option value="95.13|စစ်ကိုင်းတိုင်းဒေသကြီး">စစ်ကိုင်းတိုင်းဒေသကြီး</option>
+            <option value="94.92|မကွေးတိုင်းဒေသကြီး">မကွေးတိုင်းဒေသကြီး</option>
+            <option value="98.20|တနင်္သာရီတိုင်းဒေသကြီး">တနင်္သာရီတိုင်းဒေသကြီး</option>
+            <option value="97.39|ကချင်ပြည်နယ်">ကချင်ပြည်နယ်</option>
+            <option value="97.21|ကယားပြည်နယ်">ကယားပြည်နယ်</option>
+            <option value="97.63|ကရင်ပြည်နယ်">ကရင်ပြည်နယ်</option>
+            <option value="93.61|ချင်းပြည်နယ်">ချင်းပြည်နယ်</option>
+            <option value="97.62|မွန်ပြည်နယ်">မွန်ပြည်နယ်</option>
+            <option value="92.89|ရခိုင်ပြည်နယ်">ရခိုင်ပြည်နယ်</option>
+            <option value="97.04|ရှမ်းပြည်နယ်">ရှမ်းပြည်နယ်</option>
+          </select>
+        </label>
+        <label class="field">
+          မြို့/မြို့နယ်/ကျေးရွာ အမည် (စာရိုက်ထည့်ရန်)
+          <input type="text" id="customCity" placeholder="ဥပမာ - မန္တလေး ချမ်းမြေ့သာ" value="မန္တလေး ချမ်းမြေ့သာ">
+        </label>
+        <label class="field" id="rahuWrap" style="display:none;">
+          ဗုဒ္ဓဟူး မွေးချိန် ရွေးချယ်ရန်
+          <select id="rahuChoice">
+            <option value="auto">မွေးချိန်အလိုက် အလိုအလျောက်</option>
+            <option value="wed">ဗုဒ္ဓဟူး (မွန်းတည့်မတိုင်မီ)</option>
+            <option value="rahu">ရာဟု (မွန်းလွဲ)</option>
+          </select>
+        </label>
+      </div>
+      <div class="form-actions">
+        <button class="btn btn-primary" type="button" onclick="calculateAll()">✨ တွက်ချက်မည်</button>
+        <button class="btn" id="saveBtn" type="button" onclick="saveCurrentToFamily()">💾 မိသားစုစာရင်းထဲ သိမ်းမည်</button>
+      </div>
+    </section>
+
+    <!-- Summary Strip -->
+    <section class="summary-strip" id="summaryStrip"></section>
+
+    <!-- Mahabote + ThetYauk -->
+    <div class="grid-2">
+      <section class="card">
+        <div class="card-title">
+          <h2>🧭 မဟာဘုတ်ခွင်နှင့် အဖွား</h2>
+          <span class="pill pill-gold" id="mahaboteRemBadge">—</span>
+        </div>
+        <div class="mahabote-grid" id="mahaboteGrid"></div>
+        <div class="info-box" id="phwarDesc"></div>
+      </section>
+
+      <section class="card">
+        <div class="card-title">
+          <h2>⏳ သက်ရောက်ဂြိုဟ် (လက်ရှိအသက်)</h2>
+          <span class="pill pill-gold" id="thetBadge">—</span>
+        </div>
+        <div class="info-box" id="thetDesc"></div>
+        <ol class="step-list" id="thetSteps"></ol>
+      </section>
     </div>
-    <h2>မျှဝေနေတဲ့ အပိုင်းများ</h2>
-    <p class="hint">ကတ် တစ်ခုခုကို နှိပ်လိုက်ရင် အဲဒီ အပိုင်းရဲ့ YouTube playlist ကို တန်း ရောက်ပါမယ်။</p>
-    <div class="grid">
-      <a class="card" href="https://www.youtube.com/playlist?list=PLPWvDFtBD9y8" target="_blank" rel="noopener"><b>📊 Excel &amp; Google Sheets</b><p>ဖော်မြူလာများ, အစီရင်ခံစာများ, ရုံးသုံး လက်တွေ့ နည်းလမ်းများ</p><span class="go">▶ Playlist ကြည့်ရန်</span></a>
-      <a class="card" href="https://www.youtube.com/playlist?list=PLP9_zFNSDR8E" target="_blank" rel="noopener"><b>🤖 ChatGPT &amp; AI Prompt များ</b><p>AI ကို အလုပ် တွင်ကျယ်အောင် ခိုင်းနည်း, copy ကူးသုံးနိုင်တဲ့ prompt များ</p><span class="go">▶ Playlist ကြည့်ရန်</span></a>
-      <a class="card" href="https://www.youtube.com/playlist?list=PLfcIjBsWA6ec" target="_blank" rel="noopener"><b>🗂️ Office &amp; Workspace Tips</b><p>Word, PowerPoint နဲ့ နေ့စဉ် ရုံးသုံး လျှို့ဝှက်ချက်များ</p><span class="go">▶ Playlist ကြည့်ရန်</span></a>
-      <a class="card" href="https://www.youtube.com/playlist?list=PLb4lyhS319ok" target="_blank" rel="noopener"><b>💻 Computer Tips &amp; Shortcuts</b><p>Windows shortcut များ နဲ့ အချိန် သက်သာစေမယ့် နည်းလမ်းများ</p><span class="go">▶ Playlist ကြည့်ရန်</span></a>
-      <a class="card" href="https://www.youtube.com/playlist?list=PLflpq7BDGK4A" target="_blank" rel="noopener"><b>📰 Tech &amp; AI News</b><p>နည်းပညာ သတင်းများကို မူရင်း အရင်းအမြစ် နဲ့ တကွ မျှဝေပါတယ်</p><span class="go">▶ Playlist ကြည့်ရန်</span></a>
-      <a class="card" href="https://www.youtube.com/playlist?list=PLOEUAYkxvM2U" target="_blank" rel="noopener"><b>🎓 XL သင်ခန်းစာ အပြည့်အစုံ</b><p>၃၅ မိနစ် အပြည့်အစုံ သင်ခန်းစာများ — အစ အဆုံး တစ်ခါတည်း</p><span class="go">▶ Playlist ကြည့်ရန်</span></a>
-    </div>
+
+    <!-- Lagna & Nakshatra + Collapsible 27 Table -->
+    <section class="card">
+      <div class="card-title">
+        <h2>🌙 လဂ်နှင့် နက္ခတ်ခန့်မှန်းချက်</h2>
+        <span class="pill" id="nakshatraGanaBadge">—</span>
+      </div>
+      <div class="grid-2">
+        <div class="info-box" id="lagnaBox"></div>
+        <div class="info-box" id="nakshatraBox"></div>
+      </div>
+
+      <button class="accordion-toggle" id="nakTableToggle" type="button" onclick="toggleNakTable()">
+        <span id="nakTableToggleText">📋 နက္ခတ် ၂၇ လုံး ဇယား ဖွင့်ကြည့်မည်</span>
+        <span class="chevron" aria-hidden="true">▾</span>
+      </button>
+
+      <div class="accordion-panel" id="nakTablePanel">
+        <div class="filter-row" id="nakFilterRow">
+          <button class="filter-btn active" data-gana="all" onclick="setNakFilter('all')">အားလုံး (၂၇)</button>
+          <button class="filter-btn" data-gana="နတ်နက္ခတ်" onclick="setNakFilter('နတ်နက္ခတ်')">နတ်နက္ခတ် (ဒေဝဂဏ - ၉)</button>
+          <button class="filter-btn" data-gana="လူနက္ခတ်" onclick="setNakFilter('လူနက္ခတ်')">လူနက္ခတ် (မနုဿဂဏ - ၉)</button>
+          <button class="filter-btn" data-gana="ဘီလူးနက္ခတ်" onclick="setNakFilter('ဘီလူးနက္ခတ်')">ဘီလူးနက္ခတ် (ရက္ခသဂဏ - ၉)</button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>စဉ်</th>
+                <th>နက္ခတ်အမည်</th>
+                <th>အုပ်စု (ဂဏ)</th>
+                <th>သခင်ဂြိုဟ်</th>
+                <th>အခြေခံ သဘော</th>
+              </tr>
+            </thead>
+            <tbody id="nakTableBody"></tbody>
+          </table>
+        </div>
+        <p class="subtitle" style="margin:8px 0 0;">* Offline အတွက် နိရယန (Lahiri) ခန့်မှန်းဖော်မြူလာ သုံးထားသဖြင့် တိကျသော ဒီဂရီ/ပါဒ်ကို မြန်မာ့ဗေဒင်ပြက္ခဒိန်နှင့် တိုက်စစ်နိုင်ပါသည်။</p>
+      </div>
+    </section>
+
+    <!-- Janaka Shipwreck Fortune -->
+    <section class="card">
+      <div class="card-title">
+        <h2>⛵ ဇနက သင်္ဘောပျက်ကိန်း (အသက်အလိုက် ဟောကိန်း)</h2>
+        <span class="pill pill-gold" id="janakaBadge">—</span>
+      </div>
+      <div class="info-box" id="janakaCalc"></div>
+      <div class="janaka-timeline" id="janakaTimeline"></div>
+      <div class="info-box" id="janakaDesc"></div>
+    </section>
+
+    <!-- Newborn Baby Naming Guide -->
+    <section class="card">
+      <div class="card-title">
+        <h2>👶 မွေးကင်းစ ကလေးနာမည်ပေးနည်းနှင့် စစ်ဆေးစက်</h2>
+        <span class="pill pill-gold" id="namingDayBadge">—</span>
+      </div>
+      <div class="grid-2">
+        <div class="info-box" id="namingGuidance"></div>
+        <div class="info-box">
+          <strong>နာမည် စစ်ဆေးစက် (အက္ခရာတစ်လုံးချင်း စစ်ရန်)</strong>
+          <div class="checker-row">
+            <input type="text" id="nameCheckInput" placeholder="စစ်ဆေးလိုသော နာမည်ရိုက်ထည့်ပါ (ဥပမာ - အောင်မင်းခန့်)" oninput="checkCandidateName()">
+            <button class="btn btn-sm btn-primary" type="button" onclick="checkCandidateName()">စစ်ဆေး</button>
+          </div>
+          <div class="syllable-list" id="nameCheckResult"></div>
+        </div>
+      </div>
+
+      <div style="margin-top:16px;">
+        <div class="filter-row" id="babyGenderFilters">
+          <button class="filter-btn active" data-gender="all" onclick="setBabyGender('all')">အားလုံး</button>
+          <button class="filter-btn" data-gender="boy" onclick="setBabyGender('boy')">သားယောက်ျားလေး</button>
+          <button class="filter-btn" data-gender="girl" onclick="setBabyGender('girl')">သမီးမိန်းကလေး</button>
+        </div>
+        <div class="name-chips" id="suggestedNames"></div>
+      </div>
+
+      <ol class="step-list" style="margin-top:14px;">
+        <li>မွေးနံအက္ခရာဖြင့် စတင်ပေးခြင်းသည် အခြေခံအကျဆုံးဖြစ်ပြီး မိတ်ဘက်အက္ခရာများဖြင့် တွဲဖက်ပေးနိုင်ပါသည်။</li>
+        <li>မဟာဘုတ်အရ <strong>အမြစ်၊ အညွန့်၊ ပန်းခိုင်</strong> နေရာမှ ဂြိုဟ်အက္ခရာများကို အသုံးပြုလေ့ရှိကြသည်။</li>
+        <li>ရန်ဘက်ဂြိုဟ်အက္ခရာများကို အများအားဖြင့် ရှောင်ကြဉ်လေ့ရှိပြီး အသံထွက်သာယာ၍ အဓိပ္ပာယ်ကောင်းမွန်စေရန် ရွေးချယ်ပါ။</li>
+        <li>ဆေးရုံ/မွေးစာရင်း မသွင်းမီ မိသားစုအတွင်း အသံထွက်နှင့် အဓိပ္ပာယ်ကို တိုင်ပင်အတည်ပြုပါ။</li>
+      </ol>
+    </section>
+
+    <!-- Saved Family List -->
+    <section class="card">
+      <div class="card-title">
+        <h2>👨‍👩‍👧‍👦 သိမ်းဆည်းထားသော မိသားစုစာရင်း</h2>
+        <span class="subtitle" id="familyCount">၀ ဦး</span>
+      </div>
+      <div class="family-list" id="familyList"></div>
+    </section>
+
+    <footer>
+      မြန်မာ့ရိုးရာ ဗေဒင်ပညာရပ်အပေါ် အခြေခံထားသော တွက်ချက်မှု အထောက်အကူပြု ကိရိယာဖြစ်ပြီး ဒေတာများကို သင်၏ Browser (localStorage) ထဲတွင်သာ သီးသန့် သိမ်းဆည်းထားပါသည်။
+    </footer>
   </div>
-  <footer>TIP Lab · မြန်မာလို နည်းပညာ မျှဝေမှု · Work Smarter, Not Harder!</footer>
- <script data-goatcounter="https://tiplabmm.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+
+  <script>
+    const DAYS = [
+      { id: 0, name: "တနင်္ဂနွေ", num: 1, letters: ["အ"], display: "အ" },
+      { id: 1, name: "တနင်္လာ", num: 2, letters: ["က","ခ","ဂ","ဃ","င"], display: "က၊ ခ၊ ဂ၊ ဃ၊ င" },
+      { id: 2, name: "အင်္ဂါ", num: 3, letters: ["စ","ဆ","ဇ","ဈ","ည"], display: "စ၊ ဆ၊ ဇ၊ ဈ၊ ည" },
+      { id: 3, name: "ဗုဒ္ဓဟူး", num: 4, letters: ["လ","ဝ"], display: "လ၊ ဝ" },
+      { id: 4, name: "ကြာသပတေး", num: 5, letters: ["ပ","ဖ","ဗ","ဘ","မ"], display: "ပ၊ ဖ၊ ဗ၊ ဘ၊ မ" },
+      { id: 5, name: "သောကြာ", num: 6, letters: ["သ","ဟ"], display: "သ၊ ဟ" },
+      { id: 6, name: "စနေ", num: 0, letters: ["တ","ထ","ဒ","ဓ","န"], display: "တ၊ ထ၊ ဒ၊ ဓ၊ န" }
+    ];
+    const RAHU_DAY = { id: 7, name: "ရာဟု (ဗုဒ္ဓဟူးမွန်းလွဲ)", num: 8, letters: ["ယ","ရ"], display: "ယ၊ ရ" };
+
+    const PLANET_BY_NUM = {
+      1: "တနင်္ဂနွေ", 2: "တနင်္လာ", 3: "အင်္ဂါ", 4: "ဗုဒ္ဓဟူး",
+      5: "ကြာသပတေး", 6: "သောကြာ", 0: "စနေ", 7: "စနေ", 8: "ရာဟု"
+    };
+
+    const MAHABOTE_ORDER = [1, 4, 0, 3, 6, 2, 5];
+    const MAHABOTE_HOUSES = ["ဘင်္ဂ", "မရဏ", "အထွန်း", "သိုက်", "ရာဇ", "ပုတိ", "အဓိပတိ"];
+    const PHWAR_DESC = {
+      "ဘင်္ဂ": "နေရာဒေသ ပြောင်းရွှေ့ရတတ်ပြီး ကိုယ်တိုင်ကြိုးစားအားထုတ်မှ အောင်မြင်မှုကြီးမားတတ်ပါသည်။",
+      "မရဏ": "စိတ်မြန်လက်မြန်ရှိတတ်ပြီး ဘဝတွင် အလှည့်အပြောင်းများကြားမှ ထူးချွန်တတ်ပါသည်။",
+      "အထွန်း": "ထင်ပေါ်ကျော်ကြားတတ်၊ အကြံဉာဏ်ကောင်းရှိပြီး အလုပ်အကိုင် တိုးတက်တတ်ပါသည်။",
+      "သိုက်": "ပစ္စည်းဥစ္စာ စုဆောင်းမိတတ်၊ တည်ငြိမ်အေးချမ်းပြီး အထောက်အပံ့ကောင်း ရရှိတတ်ပါသည်။",
+      "ရာဇ": "ခေါင်းဆောင်နိုင်စွမ်းရှိပြီး ဩဇာအာဏာနှင့် အထက်လူကြီး မစမှု ရရှိတတ်ပါသည်။",
+      "ပုတိ": "စိတ်ကူးဉာဏ်ကောင်း၊ အနုပညာဆန်ပြီး ဖန်တီးနိုင်စွမ်း မြင့်မားတတ်ပါသည်။",
+      "အဓိပတိ": "ကြီးကဲတတ်၊ ကိုယ်ပိုင်မာနနှင့် ရပ်တည်မှု ခိုင်မာပြီး လူအများ၏ လေးစားမှုကို ခံရတတ်ပါသည်။"
+    };
+
+    const THET_CYCLE = [1, 2, 3, 4, 0, 5, 8, 6]; // Sunday->Mon->Tue->Wed->Sat->Thu->Rahu->Fri
+    const THET_NAMES = {1:"တနင်္ဂနွေ",2:"တနင်္လာ",3:"အင်္ဂါ",4:"ဗုဒ္ဓဟူး",0:"စနေ",5:"ကြာသပတေး",8:"ရာဟု",6:"သောကြာ"};
+
+    // Friend / Enemy pairs
+    const FRIENDS = {
+      1: [5], 5: [1],
+      2: [4], 4: [2],
+      3: [6], 6: [3],
+      0: [8], 8: [0]
+    };
+    const ENEMIES = {
+      1: [6], 6: [1],
+      2: [5], 5: [2],
+      3: [4], 4: [3],
+      0: [1,2], 8: [5]
+    };
+
+    function getRelation(p1, p2) {
+      const a = p1 === 7 ? 0 : p1;
+      const b = p2 === 7 ? 0 : p2;
+      if (a === b) return { label: "မိမိမွေးနံ (တူ)", cls: "pill-gold" };
+      if ((FRIENDS[a] || []).includes(b)) return { label: "မိတ်ဘက် (ကောင်း)", cls: "pill-good" };
+      if ((ENEMIES[a] || []).includes(b)) return { label: "ရန်ဘက် (သတိပြု)", cls: "pill-bad" };
+      return { label: "ဥဒါသိန် (ကြားနေ)", cls: "pill-warn" };
+    }
+
+    const ZODIACS = [
+      { name: "မိဿ (Aries)", lord: "အင်္ဂါ" },
+      { name: "ပြိဿ (Taurus)", lord: "သောကြာ" },
+      { name: "မေထုန် (Gemini)", lord: "ဗုဒ္ဓဟူး" },
+      { name: "ကရကဋ် (Cancer)", lord: "တနင်္လာ" },
+      { name: "သိဟ် (Leo)", lord: "တနင်္ဂနွေ" },
+      { name: "ကန် (Virgo)", lord: "ဗုဒ္ဓဟူး" },
+      { name: "တူ (Libra)", lord: "သောကြာ" },
+      { name: "ဗြိစ္ဆာ (Scorpio)", lord: "အင်္ဂါ" },
+      { name: "ဓနု (Sagittarius)", lord: "ကြာသပတေး" },
+      { name: "မကာရ (Capricorn)", lord: "စနေ" },
+      { name: "ကုမ် (Aquarius)", lord: "စနေ" },
+      { name: "မိန် (Pisces)", lord: "ကြာသပတေး" }
+    ];
+
+    const NAKSHATRAS = [
+      { name: "အဿဝဏီ", gana: "နတ်နက္ခတ်", pali: "ဒေဝဂဏ", lord: "ကိတ်", trait: "သွက်လက်၊ ကူညီတတ်၊ အစပြုအားကောင်း" },
+      { name: "ဘရဏီ", gana: "လူနက္ခတ်", pali: "မနုဿဂဏ", lord: "သောကြာ", trait: "တာဝန်ယူတတ်၊ ခံနိုင်ရည်ရှိ" },
+      { name: "ကြတ္တိကာ", gana: "ဘီလူးနက္ခတ်", pali: "ရက္ခသဂဏ", lord: "တနင်္ဂနွေ", trait: "ပြတ်သား၊ ထက်မြက်၊ ခေါင်းဆောင်နိုင်" },
+      { name: "ရောဟဏီ", gana: "လူနက္ခတ်", pali: "မနုဿဂဏ", lord: "တနင်္လာ", trait: "ဆွဲဆောင်မှုရှိ၊ အနုပညာနှင့် စီးပွားတတ်" },
+      { name: "မိဂသီ", gana: "နတ်နက္ခတ်", pali: "ဒေဝဂဏ", lord: "အင်္ဂါ", trait: "နူးညံ့၊ စူးစမ်းလေ့လာလိုစိတ် ပြင်းပြ" },
+      { name: "အဒြ", gana: "လူနက္ခတ်", pali: "မနုဿဂဏ", lord: "ရာဟု", trait: "ဉာဏ်ထက်၊ အပြောင်းအလဲခံနိုင်" },
+      { name: "ပုဏ္ဏဖုသျှု", gana: "နတ်နက္ခတ်", pali: "ဒေဝဂဏ", lord: "ကြာသပတေး", trait: "စိတ်ကောင်းရှိ၊ ပြန်လည်တည်ဆောက်နိုင်" },
+      { name: "ဖုသျှ", gana: "နတ်နက္ခတ်", pali: "ဒေဝဂဏ", lord: "စနေ", trait: "စည်းကမ်းရှိ၊ မေတ္တာတရားနှင့် ကူညီတတ်" },
+      { name: "အသလိဿ", gana: "ဘီလူးနက္ခတ်", pali: "ရက္ခသဂဏ", lord: "ဗုဒ္ဓဟူး", trait: "အတွင်းအားကောင်း၊ စူးရှသော အမြင်ရှိ" },
+      { name: "မာဃ", gana: "ဘီလူးနက္ခတ်", pali: "ရက္ခသဂဏ", lord: "ကိတ်", trait: "ဂုဏ်သိက္ခာရှိ၊ ဦးဆောင်နိုင်စွမ်းမြင့်" },
+      { name: "ပြုဗ္ဗဖလဂုနီ", gana: "လူနက္ခတ်", pali: "မနုဿဂဏ", lord: "သောကြာ", trait: "ဖော်ရွေ၊ အပေါင်းအသင်းကောင်း" },
+      { name: "ဥတ္တရဖလဂုနီ", gana: "လူနက္ခတ်", pali: "မနုဿဂဏ", lord: "တနင်္ဂနွေ", trait: "သစ္စာရှိ၊ တည်ငြိမ်၊ ကူညီတတ်" },
+      { name: "ဟဿတ", gana: "နတ်နက္ခတ်", pali: "ဒေဝဂဏ", lord: "တနင်္လာ", trait: "လက်မှုပညာထူးချွန်၊ ပါးနပ်" },
+      { name: "စိတြ", gana: "ဘီလူးနက္ခတ်", pali: "ရက္ခသဂဏ", lord: "အင်္ဂါ", trait: "ဖန်တီးနိုင်စွမ်းမြင့်၊ စိတ်ကူးလှပ" },
+      { name: "သွာတိ", gana: "နတ်နက္ခတ်", pali: "ဒေဝဂဏ", lord: "ရာဟု", trait: "လွတ်လပ်၊ လိုက်လျောညီထွေဖြစ်လွယ်" },
+      { name: "ဝိသာခါ", gana: "ဘီလူးနက္ခတ်", pali: "ရက္ခသဂဏ", lord: "ကြာသပတေး", trait: "ရည်မှန်းချက်ကြီး၊ ဇွဲရှိ" },
+      { name: "အနုရာဓ", gana: "နတ်နက္ခတ်", pali: "ဒေဝဂဏ", lord: "စနေ", trait: "မိတ်ဆွေချစ်၊ ပူးပေါင်းဆောင်ရွက်တတ်" },
+      { name: "ဇေဋ္ဌ", gana: "ဘီလူးနက္ခတ်", pali: "ရက္ခသဂဏ", lord: "ဗုဒ္ဓဟူး", trait: "ထက်မြက်၊ အကာအကွယ်ပေးတတ်" },
+      { name: "မူလ", gana: "ဘီလူးနက္ခတ်", pali: "ရက္ခသဂဏ", lord: "ကိတ်", trait: "အခြေခံအထိ စူးစမ်းလေ့လာတတ်" },
+      { name: "ပြုဗ္ဗာသဠ်", gana: "လူနက္ခတ်", pali: "မနုဿဂဏ", lord: "သောကြာ", trait: "စိတ်အားထက်သန်၊ မဆုတ်မနစ်ကြိုးစား" },
+      { name: "ဥတ္တရာသဠ်", gana: "လူနက္ခတ်", pali: "မနုဿဂဏ", lord: "တနင်္ဂနွေ", trait: "အောင်မြင်မှုရလွယ်၊ စည်းကမ်းကောင်း" },
+      { name: "သရဝဏ်", gana: "နတ်နက္ခတ်", pali: "ဒေဝဂဏ", lord: "တနင်္လာ", trait: "နားထောင်တတ်၊ ပညာသင်ယူမှုကောင်း" },
+      { name: "ဓနိဋ္ဌ", gana: "ဘီလူးနက္ခတ်", pali: "ရက္ခသဂဏ", lord: "အင်္ဂါ", trait: "တက်ကြွ၊ ဂီတ/စည်းချက်အာရုံကောင်း" },
+      { name: "သတဘိသျှ", gana: "ဘီလူးနက္ခတ်", pali: "ရက္ခသဂဏ", lord: "ရာဟု", trait: "သုတေသနဆန်၊ ကိုယ်ပိုင်အမြင်ရှိ" },
+      { name: "ပြုဗ္ဗဘဒြပိုဒ်", gana: "လူနက္ခတ်", pali: "မနုဿဂဏ", lord: "ကြာသပတေး", trait: "အတွေးနက်နဲ၊ စေတနာကောင်း" },
+      { name: "ဥတ္တရဘဒြပိုဒ်", gana: "လူနက္ခတ်", pali: "မနုဿဂဏ", lord: "စနေ", trait: "တည်ငြိမ်၊ ဉာဏ်ပညာနှင့် ပြည့်စုံ" },
+      { name: "ရေဝတီ", gana: "နတ်နက္ခတ်", pali: "ဒေဝဂဏ", lord: "ဗုဒ္ဓဟူး", trait: "ကြင်နာတတ်၊ အဆုံးသတ်ကောင်းမွန်" }
+    ];
+
+    const JANAKA_STAGES = [
+      { rem: 0, title: "ကမ်းကပ်/ဘေးကင်း", desc: "ကြိုးစားမှုများ အသီးအပွင့်ပေါ်ထွန်းပြီး တည်ငြိမ်အေးချမ်းမှု ရရှိနိုင်သည့်နှစ် ဖြစ်ပါသည်။" },
+      { rem: 1, title: "ခရီးစတင်", desc: "အကြံအစည်အသစ်၊ အလုပ်သစ် စတင်ရန် အခွင့်အလမ်းပေါ်တတ်ပြီး သတိဝီရိယဖြင့် ဆောင်ရွက်သင့်ပါသည်။" },
+      { rem: 2, title: "လှိုင်းထန်", desc: "အနှောင့်အယှက်အနည်းငယ်နှင့် စိတ်ပူပန်မှု ရှိတတ်သဖြင့် ဆုံးဖြတ်ချက်မချမီ သေချာစဉ်းစားပါ။" },
+      { rem: 3, title: "သင်္ဘောပျက်", desc: "အပြောင်းအလဲကြီးမားတတ်သဖြင့် ငွေကြေး၊ ကျန်းမာရေးနှင့် စာချုပ်စာတမ်းကိစ္စများကို အထူးဂရုစိုက်ပါ။" },
+      { rem: 4, title: "ရေကူးရုန်းကန်", desc: "ကိုယ်ပိုင်ဇွဲလုံ့လဖြင့် ဖြတ်ကျော်ရမည့်ကာလဖြစ်ပြီး လက်မလျှော့ပါက အကောင်းဘက်သို့ ပြန်လည်ဦးတည်ပါမည်။" },
+      { rem: 5, title: "နတ်သမီးမစ", desc: "မမျှော်လင့်ဘဲ အကူအညီကောင်း၊ မိတ်ဆွေကောင်းနှင့် အကြံဉာဏ်ကောင်းများ ရရှိတတ်ပါသည်။" },
+      { rem: 6, title: "နန်းတော်ရောက်", desc: "ရာထူး၊ ဂုဏ်သတင်း၊ စီးပွားရေးနှင့် မိသားစုရေးတွင် ထူးခြားစွာ တိုးတက်နိုင်သည့် မင်္ဂလာနှစ် ဖြစ်ပါသည်။" }
+    ];
+
+    const BABY_NAMES = {
+      1: {
+        boy: [{n:"အောင်ကျော်မင်း",m:"အောင်မြင်ကျော်ကြား"},{n:"အောင်ခန့်ပိုင်",m:"တည်ကြည်အောင်မြင်"},{n:"အံ့ဘုန်းမြတ်",m:"ထူးခြားမြင့်မြတ်"},{n:"အာကာစိုး",m:"ကောင်းကင်ကဲ့သို့ ကြီးမြတ်"}],
+        girl: [{n:"အေးချမ်းမေ",m:"အေးချမ်းသာယာ"},{n:"အိန္ဒြေဖြူ",m:"သိက္ခာရှိဖြူစင်"},{n:"အဉ္ဇလီထက်",m:"ထက်မြက်လှပ"},{n:"အေးသီရိ",m:"ကျက်သရေရှိအေးချမ်း"}]
+      },
+      2: {
+        boy: [{n:"ကောင်းမြတ်သူ",m:"ကောင်းမွန်မြင့်မြတ်"},{n:"ခန့်ညားအောင်",m:"တည်ကြည်ခန့်ညား"},{n:"ကောင်းခန့်ကျော်",m:"ကျော်ကြားတိုးတက်"},{n:"ငြိမ်းချမ်းကို",m:"အေးချမ်းသာယာ"}],
+        girl: [{n:"ခင်မြတ်နိုး",m:"ချစ်ခင်မြတ်နိုး"},{n:"ကေသွယ်ဦး",m:"လှပသိမ်မွေ့"},{n:"ဂျူးလီဖြူ",m:"ဖြူစင်နူးညံ့"},{n:"ခိုင်သဇင်",m:"ခိုင်မြဲလှပ"}]
+      },
+      3: {
+        boy: [{n:"စည်သူအောင်",m:"အောင်မြင်ကြီးမြတ်"},{n:"စိုင်းခန့်မင်း",m:"တည်ကြည်ထက်မြက်"},{n:"ဇော်မင်းထွန်း",m:"ထွန်းတောက်အောင်မြင်"},{n:"ညီညီထွဋ်",m:"မြင့်မြတ်ညီညွတ်"}],
+        girl: [{n:"ဆုမြတ်နိုး",m:"မြတ်နိုးဖွယ်ဆု"},{n:"ဇူးဇူးသက်",m:"ချစ်စဖွယ်အသက်"},{n:"စုလှိုင်မြတ်",m:"စုစည်းမြင့်မြတ်"},{n:"ဆုရည်မွန်",m:"မွန်မြတ်သောဆု"}]
+      },
+      4: {
+        boy: [{n:"လင်းထက်အောင်",m:"ထက်မြက်တောက်ပ"},{n:"ဝင်းထွန်းဦး",m:"တောက်ပဦးဆောင်"},{n:"လပြည့်မင်း",m:"ပြည့်စုံအေးချမ်း"},{n:"ဝေယံဖြိုး",m:"ကြွယ်ဝပြည့်စုံ"}],
+        girl: [{n:"လှိုင်မြတ်နိုး",m:"လှပမြင့်မြတ်"},{n:"ဝတ်ရည်ချို",m:"ချိုသာနူးညံ့"},{n:"လမင်းဖြူ",m:"ဖြူစင်တောက်ပ"},{n:"ဝေနှင်းဆီ",m:"မွှေးပျံ့လှပ"}]
+      },
+      5: {
+        boy: [{n:"ပြည့်စုံအောင်",m:"ပြည့်စုံအောင်မြင်"},{n:"မင်းခန့်ပိုင်",m:"တည်ကြည်အုပ်စိုး"},{n:"ဘုန်းမြတ်ကျော်",m:"ဘုန်းကံကြီးမြတ်"},{n:"ဖြိုးမင်းထက်",m:"ကြွယ်ဝထက်မြက်"}],
+        girl: [{n:"မေမြတ်နိုး",m:"မေတ္တာနှင့်မြတ်နိုး"},{n:"ပွင့်ဖြူသက်",m:"ဖြူစင်သန့်ရှင်း"},{n:"ဖူးသစ်ဦး",m:"သစ်လွင်လှပ"},{n:"မိုးသဉ္ဇာ",m:"တန်ဖိုးရှိလှပ"}]
+      },
+      6: {
+        boy: [{n:"သီဟအောင်",m:"ရဲရင့်အောင်မြင်"},{n:"သုတမင်း",m:"ပညာပြည့်ဝ"},{n:"ဟိန်းထက်ကျော်",m:"ထင်ပေါ်ထက်မြက်"},{n:"သန့်ဇင်ဦး",m:"သန့်ရှင်းမြင့်မြတ်"}],
+        girl: [{n:"သီရိမေ",m:"ကျက်သရေရှိ"},{n:"သဉ္ဇာဖြူ",m:"တန်ဖိုးရှိဖြူစင်"},{n:"ဟေမာန်ဦး",m:"အေးချမ်းသာယာ"},{n:"သက်ထားမွန်",m:"မွန်မြတ်ချစ်ခင်"}]
+      },
+      0: {
+        boy: [{n:"တေဇာအောင်",m:"တန်ခိုးကြီးအောင်မြင်"},{n:"ထက်မြက်ဦး",m:"ထက်မြက်ဦးဆောင်"},{n:"နိုင်လင်းထွန်း",m:"အောင်နိုင်တောက်ပ"},{n:"ထူးအောင်မင်း",m:"ထူးခြားအောင်မြင်"}],
+        girl: [{n:"ထက်ထက်မြတ်",m:"ထက်မြက်မြင့်မြတ်"},{n:"နွယ်နီဦး",m:"နူးညံ့သိမ်မွေ့"},{n:"တင်ဇာမေ",m:"ကျက်သရေရှိ"},{n:"နှင်းဝတ်ရည်",m:"အေးချမ်းဖြူစင်"}]
+      },
+      8: {
+        boy: [{n:"ရဲမင်းထက်",m:"ရဲရင့်ထက်မြက်"},{n:"ယဉ်ကျော်သူ",m:"ယဉ်ကျေးကျော်ကြား"},{n:"ရန်နိုင်အောင်",m:"အတားအဆီးအောင်"},{n:"ရဲရင့်မင်း",m:"သတ္တိပြည့်ဝ"}],
+        girl: [{n:"ယဉ်မွန်ဖြူ",m:"ယဉ်ကျေးဖြူစင်"},{n:"ရွှေရည်ဦး",m:"ရွှေကဲ့သို့တန်ဖိုးရှိ"},{n:"ယမင်းသိမ့်",m:"နူးညံ့သိမ်မွေ့"},{n:"ရတနာမွန်",m:"မွန်မြတ်သောရတနာ"}]
+      }
+    };
+
+    const STORAGE_KEY = "mm_astrology_family_v1";
+    let currentData = null;
+    let currentNakFilter = "all";
+    let currentBabyGender = "all";
+
+    function toMmDigits(n) {
+      const map = ["၀","၁","၂","၃","၄","၅","၆","၇","၈","၉"];
+      return String(n).replace(/\d/g, d => map[d]);
+    }
+
+    function getDayPlanetFromChar(ch) {
+      for (const d of DAYS) {
+        if (d.letters.includes(ch)) return d;
+      }
+      if (RAHU_DAY.letters.includes(ch)) return RAHU_DAY;
+      return null;
+    }
+
+    function ganaBadgeClass(gana) {
+      if (gana === "နတ်နက္ခတ်") return "pill-deva";
+      if (gana === "လူနက္ခတ်") return "pill-manussa";
+      return "pill-rakkhasa";
+    }
+
+    function isBeforeThingyan(month, day) {
+      return month < 4 || (month === 4 && day <= 16);
+    }
+
+    function computeChart(dateStr, timeStr, cityVal, rahuChoice = "auto", customCityName = "") {
+      const [y, m, d] = dateStr.split("-").map(Number);
+      const [hh, mm] = (timeStr || "09:30").split(":").map(Number);
+      const [lonStr, regionName] = (cityVal || "96.08|မန္တလေးတိုင်းဒေသကြီး").split("|");
+      const cityName = (customCityName || "").trim() || regionName;
+      const lon = parseFloat(lonStr) || 96.08;
+
+      const dt = new Date(y, m - 1, d);
+      const jsDay = dt.getDay(); // 0=Sun..6=Sat
+      let dayObj = DAYS[jsDay];
+
+      if (jsDay === 3) {
+        if (rahuChoice === "rahu" || (rahuChoice === "auto" && hh >= 12)) {
+          dayObj = RAHU_DAY;
+        }
+      }
+
+      const mmYear = y - (isBeforeThingyan(m, d) ? 639 : 638);
+      const mahaboteRem = ((mmYear % 7) + 7) % 7;
+
+      const startIdx = MAHABOTE_ORDER.indexOf(mahaboteRem);
+      const houseMap = {};
+      for (let i = 0; i < 7; i++) {
+        const num = MAHABOTE_ORDER[(startIdx + i) % 7];
+        houseMap[MAHABOTE_HOUSES[i]] = num;
+      }
+
+      const dayNumForGrid = dayObj.num === 8 ? 4 : dayObj.num;
+      let phwarHouse = "အဓိပတိ";
+      for (const h of MAHABOTE_HOUSES) {
+        if (houseMap[h] === dayNumForGrid) phwarHouse = h;
+      }
+
+      // Age & Thet-Yauk
+      const now = new Date();
+      let completedAge = now.getFullYear() - y;
+      const beforeBday = (now.getMonth() + 1 < m) || ((now.getMonth() + 1 === m) && now.getDate() < d);
+      if (beforeBday) completedAge -= 1;
+      if (completedAge < 0) completedAge = 0;
+      const enteringAge = completedAge + 1;
+      const thetRem = ((enteringAge - 1) % 8); // 0..7
+      const startCycleIdx = THET_CYCLE.indexOf(dayObj.num);
+      const thetPlanetNum = THET_CYCLE[(startCycleIdx + thetRem) % 8];
+
+      // Local Solar Time adjustment
+      const diffMins = (lon - 97.5) * 4;
+      const totalMins = hh * 60 + mm + diffMins;
+      const normMins = ((totalMins % 1440) + 1440) % 1440;
+      const lstH = Math.floor(normMins / 60);
+      const lstM = Math.round(normMins % 60);
+
+      // Approximate sidereal Sun longitude (Lahiri)
+      const startOfYear = new Date(y, 0, 0);
+      const doy = Math.floor((dt - startOfYear) / 86400000);
+      const sunTrop = (280.46 + 0.9856474 * (doy + hh / 24)) % 360;
+      const ayanamsa = 23.85 + (y - 2000) * 0.01397;
+      const sunSid = ((sunTrop - ayanamsa) % 360 + 360) % 360;
+      const sunSignIdx = Math.floor(sunSid / 30);
+
+      // Approximate Lagna (Sunrise ~6:00)
+      const hoursFromSunrise = (normMins - 360) / 60;
+      const lagnaSignIdx = ((Math.floor(sunSignIdx + hoursFromSunrise / 2)) % 12 + 12) % 12;
+
+      // Approximate Moon sidereal longitude (epoch J2000)
+      const utcDate = Date.UTC(y, m - 1, d, hh, mm) - 6.5 * 3600000;
+      const dJ2000 = (utcDate - Date.UTC(2000, 0, 1, 12, 0)) / 86400000;
+      const moonMean = (218.316 + 13.176396 * dJ2000) % 360;
+      const moonAnom = (134.963 + 13.064993 * dJ2000) % 360;
+      const moonTrop = moonMean + 6.289 * Math.sin(moonAnom * Math.PI / 180);
+      const moonSid = ((moonTrop - ayanamsa) % 360 + 360) % 360;
+      const nakIdx = Math.floor(moonSid / (360 / 27)) % 27;
+      const pada = Math.floor((moonSid % (360 / 27)) / (360 / 108)) + 1;
+
+      // Janaka Shipwreck Fortune (enteringAge % 7)
+      const janakaRem = enteringAge % 7;
+      const janakaStage = JANAKA_STAGES[janakaRem];
+
+      return {
+        dateStr, timeStr, cityVal, regionName, cityName, customCityName: (customCityName || "").trim(), rahuChoice,
+        y, m, d, hh, mm, jsDay,
+        lstStr: `${String(lstH).padStart(2, "0")}:${String(lstM).padStart(2, "0")}`,
+        diffMins: Math.round(diffMins),
+        dayObj, mmYear, mahaboteRem, houseMap, phwarHouse,
+        completedAge, enteringAge, thetRem: (enteringAge % 8), thetPlanetNum,
+        sunSign: ZODIACS[sunSignIdx],
+        lagnaSign: ZODIACS[lagnaSignIdx],
+        nakIdx, nak: NAKSHATRAS[nakIdx], pada,
+        moonDeg: Math.round(moonSid * 10) / 10,
+        janakaRem, janakaStage
+      };
+    }
+
+    function syncCustomCityFromSelect() {
+      const sel = document.getElementById("birthCity");
+      const regionName = (sel.value || "").split("|")[1] || "";
+      document.getElementById("customCity").value = regionName;
+    }
+
+    function calculateAll() {
+      const dateStr = document.getElementById("birthDate").value || "2026-12-26";
+      const timeStr = document.getElementById("birthTime").value || "09:30";
+      const cityVal = document.getElementById("birthCity").value;
+      const customCityName = document.getElementById("customCity").value.trim();
+      const rahuChoice = document.getElementById("rahuChoice").value;
+
+      const [y, m, d] = dateStr.split("-").map(Number);
+      const isWed = new Date(y, m - 1, d).getDay() === 3;
+      document.getElementById("rahuWrap").style.display = isWed ? "flex" : "none";
+
+      currentData = computeChart(dateStr, timeStr, cityVal, rahuChoice, customCityName);
+      renderAll();
+    }
+
+    function renderAll() {
+      const c = currentData;
+      if (!c) return;
+
+      // Summary Strip
+      document.getElementById("summaryStrip").innerHTML = `
+        <div class="stat-box">
+          <div class="k">မြန်မာခုနှစ် / အကြွင်း</div>
+          <div class="v">${toMmDigits(c.mmYear)} ခုနှစ်</div>
+          <div class="s">${toMmDigits(c.mahaboteRem)} ကြွင်းနှစ်</div>
+        </div>
+        <div class="stat-box">
+          <div class="k">မွေးနံ / အဖွား</div>
+          <div class="v">${c.dayObj.name}</div>
+          <div class="s">${c.phwarHouse}ဖွား</div>
+        </div>
+        <div class="stat-box">
+          <div class="k">လက်ရှိအသက် / သက်ရောက်</div>
+          <div class="v">${toMmDigits(c.enteringAge)} နှစ်ဝင်</div>
+          <div class="s">${THET_NAMES[c.thetPlanetNum]} ဂြိုဟ်</div>
+        </div>
+        <div class="stat-box">
+          <div class="k">လဂ် / နက္ခတ်</div>
+          <div class="v">${c.lagnaSign.name.split(" ")[0]}လဂ်</div>
+          <div class="s">${c.nak.name} (${c.nak.gana})</div>
+        </div>
+      `;
+
+      // Mahabote 3x3
+      document.getElementById("mahaboteRemBadge").textContent = `${toMmDigits(c.mahaboteRem)} ကြွင်း`;
+      const layout = [
+        null, "အဓိပတိ", null,
+        "အထွန်း", "သိုက်", "ရာဇ",
+        "ဘင်္ဂ", "မရဏ", "ပုတိ"
+      ];
+      const dayNumForGrid = c.dayObj.num === 8 ? 4 : c.dayObj.num;
+      document.getElementById("mahaboteGrid").innerHTML = layout.map(h => {
+        if (!h) return `<div class="m-cell empty"></div>`;
+        const num = c.houseMap[h];
+        const isActive = num === dayNumForGrid;
+        return `
+          <div class="m-cell ${isActive ? "active" : ""}">
+            <div class="m-house">${h}${isActive ? " ★" : ""}</div>
+            <div class="m-num">${toMmDigits(num)}</div>
+            <div class="m-day">${PLANET_BY_NUM[num]}</div>
+          </div>
+        `;
+      }).join("");
+
+      document.getElementById("phwarDesc").innerHTML = `
+        <strong>${c.phwarHouse}ဖွား (${c.dayObj.name})</strong> — ${PHWAR_DESC[c.phwarHouse]}
+      `;
+
+      // Thet-Yauk
+      const rel = getRelation(c.dayObj.num, c.thetPlanetNum);
+      document.getElementById("thetBadge").textContent = `${THET_NAMES[c.thetPlanetNum]}ဂြိုဟ်`;
+      document.getElementById("thetDesc").innerHTML = `
+        လက်ရှိအသက် (<strong>${toMmDigits(c.completedAge)} နှစ်ပြည့် / ${toMmDigits(c.enteringAge)} နှစ်အတွင်း</strong>) တွင်
+        <strong>${THET_NAMES[c.thetPlanetNum]}ဂြိုဟ်</strong> ထဲသို့ ရောက်ရှိနေပါသည်။<br>
+        <div style="margin-top:8px;"><span class="pill ${rel.cls}">မွေးနံနှင့် ဆက်ဆံရေး — ${rel.label}</span></div>
+      `;
+      document.getElementById("thetSteps").innerHTML = `
+        <li>ဝင်ဆဲအသက် ${toMmDigits(c.enteringAge)} ÷ ၈ = အကြွင်း <strong>${toMmDigits(c.enteringAge % 8)}</strong></li>
+        <li>မွေးနံ <strong>${c.dayObj.name}</strong> မှ စရေတွက်လျှင် <strong>${THET_NAMES[c.thetPlanetNum]}ဂြိုဟ်</strong> ကျရောက်ပါသည်။</li>
+      `;
+
+      // Lagna & Nakshatra
+      const ganaCls = ganaBadgeClass(c.nak.gana);
+      document.getElementById("nakshatraGanaBadge").className = `pill ${ganaCls}`;
+      document.getElementById("nakshatraGanaBadge").textContent = `${c.nak.name} • ${c.nak.gana}`;
+      document.getElementById("lagnaBox").innerHTML = `
+        <strong>လဂ် (Ascendant) ခန့်မှန်းချက်: ${c.lagnaSign.name}</strong><br>
+        လဂ်အရှင်သခင်ဂြိုဟ်: <strong>${c.lagnaSign.lord}</strong><br>
+        တနင်္ဂနွေရှိရာ ရာသီ: ${c.sunSign.name}<br>
+        မွေးရာမြို့ ဒေသစံတော်ချိန် (${c.cityName}): <strong>${c.lstStr}</strong> (${c.diffMins >= 0 ? "+" : ""}${toMmDigits(c.diffMins)} မိနစ်)
+      `;
+      document.getElementById("nakshatraBox").innerHTML = `
+        <strong>စန်းနက္ခတ်: ${c.nak.name} (ပါဒ် ${toMmDigits(c.pada)})</strong><br>
+        အုပ်စု: <span class="pill ${ganaCls}" style="padding:2px 8px;">${c.nak.gana} (${c.nak.pali})</span><br>
+        နက္ခတ်သခင်ဂြိုဟ်: <strong>${c.nak.lord}</strong><br>
+        အခြေခံ စရိုက်: ${c.nak.trait}
+      `;
+
+      renderNakTable();
+
+      // Janaka
+      document.getElementById("janakaBadge").textContent = `အကြွင်း ${toMmDigits(c.janakaRem)} • ${c.janakaStage.title}`;
+      document.getElementById("janakaCalc").innerHTML = `
+        ဝင်ဆဲအသက် <strong>${toMmDigits(c.enteringAge)}</strong> ÷ <strong>၇</strong> = <strong>${toMmDigits(Math.floor(c.enteringAge / 7))}</strong> ၊ အကြွင်း <strong>${toMmDigits(c.janakaRem)}</strong>
+        → <strong>${c.janakaStage.title}</strong>
+      `;
+      document.getElementById("janakaTimeline").innerHTML = JANAKA_STAGES.map(st => `
+        <div class="j-stage ${st.rem === c.janakaRem ? "current" : ""}">
+          <div class="rem">${toMmDigits(st.rem)}</div>
+          <div class="lbl">${st.title}</div>
+        </div>
+      `).join("");
+      document.getElementById("janakaDesc").innerHTML = `
+        <strong>${c.janakaStage.title}</strong> — ${c.janakaStage.desc}
+      `;
+
+      // Baby Naming
+      document.getElementById("namingDayBadge").textContent = `${c.dayObj.name} • (${c.dayObj.display})`;
+      const friendNums = FRIENDS[c.dayObj.num === 7 ? 0 : c.dayObj.num] || [];
+      const enemyNums = ENEMIES[c.dayObj.num === 7 ? 0 : c.dayObj.num] || [];
+      const friendStr = friendNums.map(n => PLANET_BY_NUM[n]).join("၊ ") || "—";
+      const enemyStr = enemyNums.map(n => PLANET_BY_NUM[n]).join("၊ ") || "—";
+      document.getElementById("namingGuidance").innerHTML = `
+        <strong>${c.dayObj.name} ကလေးအတွက် အခြေခံလမ်းညွှန်</strong><br>
+        မွေးနံအက္ခရာ: <strong>${c.dayObj.display}</strong><br>
+        မိတ်ဘက်ဂြိုဟ်: <span style="color:var(--good);font-weight:700;">${friendStr}</span><br>
+        ရှောင်ကြဉ်သင့်သော ရန်ဘက်: <span style="color:var(--bad);font-weight:700;">${enemyStr}</span><br>
+        မဟာဘုတ် အမြစ်/အညွန့်/ပန်းခိုင်: <strong>${PLANET_BY_NUM[c.houseMap["အထွန်း"]]}၊ ${PLANET_BY_NUM[c.houseMap["ရာဇ"]]}၊ ${PLANET_BY_NUM[c.houseMap["သိုက်"]]}</strong>
+      `;
+      renderBabyNames();
+      checkCandidateName();
+    }
+
+    function toggleNakTable() {
+      const panel = document.getElementById("nakTablePanel");
+      const btn = document.getElementById("nakTableToggle");
+      const txt = document.getElementById("nakTableToggleText");
+      const isOpen = panel.classList.toggle("open");
+      btn.classList.toggle("open", isOpen);
+      txt.textContent = isOpen ? "📋 နက္ခတ် ၂၇ လုံး ဇယား ပြန်ပိတ်မည်" : "📋 နက္ခတ် ၂၇ လုံး ဇယား ဖွင့်ကြည့်မည်";
+    }
+
+    function setNakFilter(gana) {
+      currentNakFilter = gana;
+      document.querySelectorAll("#nakFilterRow .filter-btn").forEach(b => {
+        b.classList.toggle("active", b.dataset.gana === gana);
+      });
+      renderNakTable();
+    }
+
+    function renderNakTable() {
+      const body = document.getElementById("nakTableBody");
+      const activeIdx = currentData ? currentData.nakIdx : -1;
+      body.innerHTML = NAKSHATRAS.map((n, i) => {
+        if (currentNakFilter !== "all" && n.gana !== currentNakFilter) return "";
+        const isCurrent = i === activeIdx;
+        return `
+          <tr class="${isCurrent ? "highlight-row" : ""}">
+            <td>${toMmDigits(i + 1)}</td>
+            <td><strong>${n.name}</strong> ${isCurrent ? '<span class="pill pill-gold" style="padding:1px 7px;font-size:0.72rem;margin-left:4px;">လက်ရှိဇာတာ</span>' : ""}</td>
+            <td><span class="pill ${ganaBadgeClass(n.gana)}">${n.gana} (${n.pali})</span></td>
+            <td>${n.lord}</td>
+            <td>${n.trait}</td>
+          </tr>
+        `;
+      }).join("");
+    }
+
+    function setBabyGender(g) {
+      currentBabyGender = g;
+      document.querySelectorAll("#babyGenderFilters .filter-btn").forEach(b => {
+        b.classList.toggle("active", b.dataset.gender === g);
+      });
+      renderBabyNames();
+    }
+
+    function renderBabyNames() {
+      const box = document.getElementById("suggestedNames");
+      if (!currentData) return;
+      const key = currentData.dayObj.num === 7 ? 0 : currentData.dayObj.num;
+      const pool = BABY_NAMES[key] || BABY_NAMES[1];
+      let list = [];
+      if (currentBabyGender === "all" || currentBabyGender === "boy") {
+        list = list.concat(pool.boy.map(x => ({ ...x, g: "သား" })));
+      }
+      if (currentBabyGender === "all" || currentBabyGender === "girl") {
+        list = list.concat(pool.girl.map(x => ({ ...x, g: "သမီး" })));
+      }
+      box.innerHTML = list.map(item => `
+        <div class="name-chip" onclick="useSuggestedName('${item.n}')">
+          <div class="nm">${item.n}</div>
+          <div class="mn">${item.g} • ${item.m}</div>
+        </div>
+      `).join("");
+    }
+
+    function useSuggestedName(name) {
+      document.getElementById("nameCheckInput").value = name;
+      checkCandidateName();
+    }
+
+    function checkCandidateName() {
+      const input = (document.getElementById("nameCheckInput").value || "").trim();
+      const out = document.getElementById("nameCheckResult");
+      if (!input || !currentData) {
+        out.innerHTML = `<span class="subtitle">စစ်ဆေးလိုသော အမည်ကို ရိုက်ထည့်ပါ သို့မဟုတ် အောက်မှ နာမည်ကတ်ကို နှိပ်ပါ။</span>`;
+        return;
+      }
+      // Extract Myanmar base consonants (skip combining marks/vowels)
+      const chars = Array.from(input).filter(ch => /[\u1000-\u1021]/.test(ch));
+      if (!chars.length) {
+        out.innerHTML = `<span class="subtitle">မြန်မာအက္ခရာ မတွေ့ရှိပါ။</span>`;
+        return;
+      }
+      out.innerHTML = chars.map(ch => {
+        const d = getDayPlanetFromChar(ch);
+        if (!d) return "";
+        const rel = getRelation(currentData.dayObj.num, d.num);
+        return `
+          <div class="syl-card">
+            <strong style="font-size:1.05rem;color:var(--gold-light);">${ch}</strong>
+            <span class="subtitle">${d.name} (${toMmDigits(d.num)})</span>
+            <span class="pill ${rel.cls}" style="padding:1px 7px;font-size:0.72rem;margin-top:2px;">${rel.label}</span>
+          </div>
+        `;
+      }).join("");
+    }
+
+    // Family List localStorage
+    function loadFamily() {
+      try {
+        return JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+      } catch {
+        return [];
+      }
+    }
+
+    function saveFamily(list) {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(list));
+    }
+
+    function saveCurrentToFamily() {
+      if (!currentData) return;
+      const nameInput = document.getElementById("personName").value.trim();
+      const name = nameInput || `${currentData.dayObj.name} (${currentData.dateStr})`;
+      const list = loadFamily();
+      list.unshift({
+        id: Date.now(),
+        name,
+        dateStr: currentData.dateStr,
+        timeStr: currentData.timeStr,
+        cityVal: currentData.cityVal,
+        customCityName: currentData.cityName,
+        rahuChoice: currentData.rahuChoice,
+        dayName: currentData.dayObj.name,
+        phwar: currentData.phwarHouse,
+        janakaTitle: currentData.janakaStage.title,
+        janakaRem: currentData.janakaRem,
+        nakshatraName: currentData.nak.name,
+        nakshatraGana: currentData.nak.gana
+      });
+      saveFamily(list);
+      renderFamily();
+    }
+
+    function loadFamilyEntry(id) {
+      const item = loadFamily().find(x => x.id === id);
+      if (!item) return;
+      document.getElementById("personName").value = item.name;
+      document.getElementById("birthDate").value = item.dateStr;
+      document.getElementById("birthTime").value = item.timeStr || "09:30";
+      document.getElementById("birthCity").value = item.cityVal || "96.08|မန္တလေးတိုင်းဒေသကြီး";
+      if (!document.getElementById("birthCity").value) {
+        document.getElementById("birthCity").selectedIndex = 0;
+      }
+      document.getElementById("customCity").value = item.customCityName || ((item.cityVal || "").split("|")[1] || "မန္တလေး ချမ်းမြေ့သာ");
+      document.getElementById("rahuChoice").value = item.rahuChoice || "auto";
+      calculateAll();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function deleteFamilyEntry(id) {
+      const list = loadFamily().filter(x => x.id !== id);
+      saveFamily(list);
+      renderFamily();
+    }
+
+    function renderFamily() {
+      const list = loadFamily();
+      document.getElementById("familyCount").textContent = `${toMmDigits(list.length)} ဦး`;
+      const container = document.getElementById("familyList");
+      if (!list.length) {
+        container.innerHTML = `<div class="info-box" style="grid-column:1/-1;">သိမ်းဆည်းထားသော မိသားစုဝင် မရှိသေးပါ။ အထက်မှ <strong>"မိသားစုစာရင်းထဲ သိမ်းမည်"</strong> ကို နှိပ်ပြီး ထည့်သွင်းနိုင်ပါသည်။</div>`;
+        return;
+      }
+      container.innerHTML = list.map(item => {
+        let nakName = item.nakshatraName;
+        let nakGana = item.nakshatraGana;
+        if (!nakName || !nakGana) {
+          const fallback = computeChart(item.dateStr, item.timeStr || "09:30", item.cityVal || "96.08|မန္တလေးတိုင်းဒေသကြီး", item.rahuChoice || "auto", item.customCityName || "");
+          nakName = fallback.nak.name;
+          nakGana = fallback.nak.gana;
+        }
+        return `
+          <div class="family-item">
+            <div class="family-item-top">
+              <div>
+                <div class="family-name">${item.name}</div>
+                <div class="family-meta">${item.dateStr} • ${item.timeStr || "09:30"} • ${item.dayName} • ${item.phwar}ဖွား</div>
+              </div>
+              <button class="btn btn-danger" type="button" onclick="deleteFamilyEntry(${item.id})">ဖျက်</button>
+            </div>
+            <div class="family-badges">
+              <span class="pill pill-gold">⛵ ${item.janakaTitle}</span>
+              <span class="pill ${ganaBadgeClass(nakGana)}">${nakName} • ${nakGana}</span>
+            </div>
+            <div class="family-actions">
+              <button class="btn btn-sm btn-ghost" type="button" onclick="loadFamilyEntry(${item.id})">ပြန်ဖွင့်ကြည့်မည်</button>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    // Init
+    calculateAll();
+    renderFamily();
+  </script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js').catch(() => {});
+      });
+    }
+  </script>
 </body>
 </html>
