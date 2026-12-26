@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TIP Lab Official Security Center — တရားဝင် Website စစ်ဆေးရန်</title>
+<meta name="description" content="TIP Lab တရားဝင် website နှင့် channel link များစာရင်း၊ link မှန်မမှန် စစ်ဆေးရန် နေရာ။">
+<style>
+:root{--navy:#0b1f3a;--navy2:#122c52;--gold:#d4af37;--gold2:#f2d67c;--ink:#17233b;--muted:#5b6a84;--bg:#f4f6fb;--card:#ffffff;--ok:#12733f;--okbg:#e6f5ec;--warn:#9a6200;--warnbg:#fdf3dd;--bad:#b42318;--badbg:#fdecea;--radius:16px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Pyidaungsu","Noto Sans Myanmar","Myanmar Text",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.75;font-size:16px}
+a{color:#0b4ea2;word-break:break-all}
+header{background:linear-gradient(160deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;padding:34px 18px 28px;text-align:center;border-bottom:4px solid var(--gold)}
+header .brand{letter-spacing:3px;font-weight:700;color:var(--gold2);font-size:15px}
+header h1{margin:8px 0 4px;font-size:clamp(24px,6vw,38px);line-height:1.35}
+header p{margin:6px auto 0;max-width:640px;color:#d7e1f2}
+main{max-width:860px;margin:0 auto;padding:20px 14px 48px}
+section{background:var(--card);border:1px solid #e2e8f4;border-radius:var(--radius);padding:20px 18px;margin:16px 0;box-shadow:0 2px 10px rgba(11,31,58,.05)}
+h2{margin:0 0 10px;font-size:21px;color:var(--navy);border-left:5px solid var(--gold);padding-left:10px;line-height:1.5}
+h3{margin:16px 0 6px;font-size:17px;color:var(--navy)}
+p{margin:8px 0}
+.small{font-size:14px;color:var(--muted)}
+.verify-box{display:flex;flex-direction:column;gap:10px;margin-top:12px}
+.verify-box input{width:100%;padding:14px 14px;font-size:16px;font-family:inherit;border:2px solid #c9d4e8;border-radius:12px;background:#fbfcff}
+.verify-box input:focus{outline:none;border-color:var(--gold)}
+.verify-box button{padding:14px;font-size:17px;font-weight:700;font-family:inherit;border:none;border-radius:12px;background:var(--navy);color:var(--gold2);cursor:pointer}
+.verify-box button:active{transform:scale(.99)}
+#result{display:none;margin-top:14px;padding:14px 16px;border-radius:12px;font-size:16px}
+#result.official{display:block;background:var(--okbg);border:1.5px solid var(--ok);color:#0b4d29}
+#result.unknown{display:block;background:var(--warnbg);border:1.5px solid var(--warn);color:#6d4500}
+#result.notofficial{display:block;background:var(--badbg);border:1.5px solid var(--bad);color:#7a150e}
+#result .big{font-size:19px;font-weight:700}
+.reg-item{display:flex;gap:12px;align-items:flex-start;padding:13px 4px;border-bottom:1px solid #edf1f8}
+.reg-item:last-child{border-bottom:none}
+.reg-num{flex:0 0 auto;width:34px;height:34px;border-radius:50%;background:var(--navy);color:var(--gold2);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:15px;margin-top:2px}
+.reg-item .name{font-weight:700;color:var(--navy)}
+.tag{display:inline-block;font-size:12.5px;font-weight:700;padding:1px 9px;border-radius:999px;background:var(--okbg);color:var(--ok);border:1px solid #bfe3cf;margin-left:6px;vertical-align:2px}
+ul{margin:8px 0;padding-left:22px}
+li{margin:5px 0}
+.notice{background:#fffaf0;border:1.5px solid var(--gold);border-radius:12px;padding:14px 16px}
+.report-links{display:grid;grid-template-columns:1fr;gap:10px;margin-top:12px}
+@media(min-width:560px){.report-links{grid-template-columns:1fr 1fr}}
+.report-links a{display:block;text-align:center;text-decoration:none;font-weight:700;padding:13px 10px;border-radius:12px;background:var(--navy);color:#fff}
+.report-links a span{color:var(--gold2)}
+footer{text-align:center;color:var(--muted);font-size:14px;padding:8px 16px 34px}
+.badge-demo{display:inline-flex;align-items:center;gap:8px;background:var(--navy);color:#fff;border:1.5px solid var(--gold);border-radius:999px;padding:7px 16px;font-weight:700;text-decoration:none}
+.badge-demo .dot{color:var(--gold2)}
+code{background:#eef2fa;border-radius:6px;padding:1px 6px;font-family:ui-monospace,Consolas,monospace;font-size:14px;word-break:break-all}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">T I P &nbsp;L A B</div>
+  <h1>Official Security Center</h1>
+  <p>TIP Lab တရားဝင် website ဟုတ်မဟုတ် ကိုယ်တိုင် စစ်ဆေးနိုင်တဲ့ နေရာပါ။ အတု link တွေကနေ ကာကွယ်ဖို့ link တစ်ခုခု သံသယရှိရင် ဒီမှာ အရင် စစ်ပါ။</p>
+</header>
+<main>
+
+<section id="verify">
+  <h2>၁။ Link မှန်မမှန် စစ်ဆေးရန်</h2>
+  <p>စစ်ချင်တဲ့ link (URL) ကို အောက်မှာ ကူးထည့်ပြီး <strong>“စစ်ဆေးမယ်”</strong> ခလုတ်ကို နှိပ်ပါ။</p>
+  <div class="verify-box">
+    <input id="urlInput" type="text" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="ဥပမာ — https://tiplabmm.github.io/cv-maker/">
+    <button id="verifyBtn" type="button">စစ်ဆေးမယ်</button>
+  </div>
+  <div id="result" role="status" aria-live="polite"></div>
+  <p class="small">မှတ်ချက် — ဤစစ်ဆေးမှုက သင့်ဖုန်း/ကွန်ပျူတာထဲမှာပဲ လုပ်တာပါ။ ထည့်လိုက်တဲ့ link ကို ဘယ်နေရာကိုမှ မပို့ပါ။</p>
+</section>
+
+<section id="registry">
+  <h2>၂။ တရားဝင် Website စာရင်း (Official Registry)</h2>
+  <p>TIP Lab ရဲ့ တရားဝင် website တွေက အောက်ပါ ၅ ခုသာ ဖြစ်ပါတယ်။ အားလုံး <code>tiplabmm.github.io</code> domain အောက်မှာပဲ ရှိပါတယ်။</p>
+  <div id="siteList"></div>
+  <h3>တရားဝင် Channel များ</h3>
+  <div id="channelList"></div>
+</section>
+
+<section id="brand">
+  <h2>၃။ TIP Lab အမှတ်အသား (Brand Identity)</h2>
+  <ul>
+    <li>TIP Lab website တိုင်းရဲ့ အောက်ခြေ (footer) မှာ အောက်ပါ <strong>Official badge</strong> ပါရပါမယ်။ Badge ကို နှိပ်ရင် ဒီ Security Center စာမျက်နှာကို ရောက်ရပါမယ်။</li>
+    <li>အရောင်အမှတ်အသား — အပြာရင့် (navy) နှင့် ရွှေရောင် (gold) ဖြစ်ပါတယ်။</li>
+    <li>TIP Lab tool တွေက <strong>အခမဲ့</strong> ဖြစ်ပြီး အကောင့်ဖွင့်ဖို့၊ password ထည့်ဖို့၊ ငွေပေးဖို့ <strong>ဘယ်တော့မှ မတောင်းပါ</strong>။</li>
+    <li>သင့်အချက်အလက်တွေက သင့် browser ထဲမှာပဲ ရှိပြီး server ဆီ မပို့ပါ။</li>
+  </ul>
+  <p style="text-align:center;margin:16px 0 4px">
+    <a class="badge-demo" href="https://tiplabmm.github.io/security/"><span class="dot">🛡</span> TIP Lab Official — စစ်ဆေးရန်</a>
+  </p>
+  <div class="notice">
+    <strong>သတိပြုရန် —</strong> Website တစ်ခုက သူ့ဘာသာသူ “Official” လို့ ရေးထားရုံနဲ့ မယုံပါနဲ့။ ဒီစာမျက်နှာရဲ့ စာရင်းထဲမှာ ပါမှ တရားဝင်ဖြစ်ပါတယ်။ အသေချာဆုံးနည်းကတော့ TIP Lab YouTube / Facebook / Telegram channel တွေက တင်ထားတဲ့ link ကနေပဲ ဝင်တာပါ။
+  </div>
+</section>
+
+<section id="report">
+  <h2>၄။ အတု Website တွေ့ရင် အကြောင်းကြားရန်</h2>
+  <p>TIP Lab နာမည်သုံးပြီး အတုလုပ်ထားတဲ့ website/link တွေ့ရင် အောက်ပါ channel တစ်ခုခုကနေ link အပြည့်အစုံနဲ့တကွ အကြောင်းကြားပေးပါ။ Password တွေ၊ ကိုယ်ရေးအချက်အလက်တွေ ထည့်မပို့ပါနဲ့။</p>
+  <div class="report-links">
+    <a href="https://t.me/tiplabmm" target="_blank" rel="noopener">Telegram Channel<br><span>@tiplabmm</span></a>
+    <a href="https://www.facebook.com/profile.php?id=61595366676123" target="_blank" rel="noopener">Facebook Page<br><span>TIP Lab.mm</span></a>
+  </div>
+  <ul>
+    <li>အတု link ကို မနှိပ်ပါနဲ့၊ file မဒေါင်းပါနဲ့။</li>
+    <li>ဖြစ်နိုင်ရင် screenshot ရိုက်ထားပြီး link စာသားကိုသာ ကူးပို့ပါ။</li>
+    <li>အတု site မှာ password ထည့်မိခဲ့ရင် အဲဒီ password ကို ချက်ချင်း ပြောင်းပါ။</li>
+  </ul>
+</section>
+
+<section id="notice">
+  <h2>၅။ လုံခြုံရေး အသိပေးချက် (Security Notice)</h2>
+  <ul>
+    <li>TIP Lab သည် နည်းပညာအကြောင်းအရာများကို မြန်မာဘာသာဖြင့် အခမဲ့ ပြန်လည် မျှဝေနေသော channel ဖြစ်ပါတယ်။ သင်တန်းရောင်းချခြင်း မရှိပါ။</li>
+    <li>အခမဲ့ file/link တွေကို Telegram bot <strong>@tiplab_mm_bot</strong> ကနေသာ ပေးပါတယ်။ တခြားနေရာက ငွေတောင်းရင် အတုဖြစ်ပါတယ်။</li>
+    <li>ဒီစာမျက်နှာက တရားဝင် link စာရင်းရဲ့ ဗဟိုမှတ်တမ်း (Central Source of Truth) ဖြစ်ပါတယ်။ Website အသစ်ထွက်တိုင်း ဒီစာရင်းထဲ ထည့်သွင်းပါမယ်။</li>
+  </ul>
+  <p class="small">Registry version 1.0 · နောက်ဆုံးပြင်ဆင်သည့်ရက် — 2026-12-26 · စက်ဖတ်နိုင်သော စာရင်း — <a href="registry.json">registry.json</a></p>
+</section>
+
+</main>
+<footer>© TIP Lab — Official Web Security &amp; Brand Protection System<br>တရားဝင် link များကိုသာ အသုံးပြုပေးပါ။</footer>
+
+<script id="verify-logic">
+"use strict";
+/* TIP Lab Official Registry — verification logic (pure, no DOM, testable) */
+var TIPLAB_REGISTRY = [
+  { name: "TIP Lab ပင်မစာမျက်နှာ (Hub)", url: "https://tiplabmm.github.io/", host: "tiplabmm.github.io", pathPrefix: "/", exactRoot: true },
+  { name: "ဖိတ်စာ အလွယ်လုပ်ရန် (E-Invitations Editor)", url: "https://tiplabmm.github.io/e-invitations/editor.html", host: "tiplabmm.github.io", pathPrefix: "/e-invitations/" },
+  { name: "မြန်မာဗေဒင် တွက်ရန် (Myanmar Astrology)", url: "https://tiplabmm.github.io/myanmar-astrology/", host: "tiplabmm.github.io", pathPrefix: "/myanmar-astrology/" },
+  { name: "Card အလွယ်လုပ်ရန် (Greeting Card Maker)", url: "https://tiplabmm.github.io/greeting-card-maker/", host: "tiplabmm.github.io", pathPrefix: "/greeting-card-maker/" },
+  { name: "CV အလွယ်လုပ်ရန် (CV Maker)", url: "https://tiplabmm.github.io/cv-maker/", host: "tiplabmm.github.io", pathPrefix: "/cv-maker/" },
+  { name: "TIP Lab Official Security Center", url: "https://tiplabmm.github.io/security/", host: "tiplabmm.github.io", pathPrefix: "/security/" },
+  { name: "YouTube @TIPLab_mm", url: "https://www.youtube.com/@TIPLab_mm", host: "youtube.com", pathPrefix: "/@tiplab_mm" },
+  { name: "TikTok @tiplab_mm", url: "https://www.tiktok.com/@tiplab_mm", host: "tiktok.com", pathPrefix: "/@tiplab_mm" },
+  { name: "Facebook TIP Lab.mm", url: "https://www.facebook.com/profile.php?id=61595366676123", host: "facebook.com", pathPrefix: "/profile.php", queryId: "61595366676123" },
+  { name: "Telegram Channel @tiplabmm", url: "https://t.me/tiplabmm", host: "t.me", pathPrefix: "/tiplabmm" },
+  { name: "Telegram Bot @tiplab_mm_bot", url: "https://t.me/tiplab_mm_bot", host: "t.me", pathPrefix: "/tiplab_mm_bot" }
+];
+
+function tiplabNormalize(raw) {
+  if (typeof raw !== "string") return null;
+  var s = raw.trim();
+  if (!s) return null;
+  if (!/^[a-zA-Z][a-zA-Z0-9+.-]*:\/\//.test(s)) s = "https://" + s;
+  var u;
+  try { u = new URL(s); } catch (e) { return null; }
+  var host = u.hostname.toLowerCase().replace(/^www\./, "").replace(/\.$/, "");
+  var path = u.pathname || "/";
+  try { path = decodeURIComponent(path); } catch (e) {}
+  path = path.toLowerCase();
+  if (path.length > 1) path = path.replace(/\/+$/, "") + "/";
+  return { protocol: u.protocol.toLowerCase(), host: host, path: path, search: u.search || "", href: u.href };
+}
+
+function tiplabIsLookalike(host, path) {
+  /* Any host that imitates tiplabmm but is not the real one. */
+  var squashed = host.replace(/[^a-z0-9]/g, "");
+  if (host === "tiplabmm.github.io") return false;
+  if (squashed.indexOf("tiplab") !== -1) return true;
+  if (host.indexOf("tiplabmm") !== -1) return true;
+  if (/(^|\.)tiplab(mm)?(-|_|\.)/.test(host)) return true;
+  /* Official-looking path on a foreign host, e.g. evil.com/tiplabmm */
+  if (path && path.indexOf("tiplab") !== -1 && host !== "youtube.com" && host !== "tiktok.com" && host !== "facebook.com" && host !== "t.me") return true;
+  return false;
+}
+
+function tiplabVerify(raw) {
+  var n = tiplabNormalize(raw);
+  if (!n) return { status: "unknown", title: "စစ်ဆေး၍ မရပါ", detail: "Link ပုံစံ မှန်ကန်မှု မရှိပါ။ Link အပြည့်အစုံကို ပြန်ကူးထည့်ပြီး စစ်ပါ။" };
+  for (var i = 0; i < TIPLAB_REGISTRY.length; i++) {
+    var r = TIPLAB_REGISTRY[i];
+    if (n.host !== r.host) continue;
+    var prefix = r.pathPrefix.toLowerCase();
+    var pathOk;
+    if (r.exactRoot) pathOk = (n.path === "/");
+    else if (prefix.charAt(prefix.length - 1) === "/") pathOk = (n.path === prefix.replace(/\/$/, "") || n.path.indexOf(prefix) === 0);
+    else pathOk = (n.path === prefix || n.path.indexOf(prefix + "/") === 0);
+    if (!pathOk) continue;
+    if (r.queryId && n.search.indexOf("id=" + r.queryId) === -1) continue;
+    return { status: "official", title: "✅ တရားဝင် Link ဖြစ်ပါတယ်", detail: "ဒီ link က TIP Lab တရားဝင် စာရင်းထဲမှာ ပါပါတယ် — " + r.name + " (" + r.url + ")" };
+  }
+  if (n.host === "tiplabmm.github.io") {
+    return { status: "unknown", title: "⚠ မသိရသေးသော Link", detail: "Domain ကတော့ TIP Lab ရဲ့ တရားဝင် domain ဖြစ်ပေမယ့် ဒီစာမျက်နှာက တရားဝင် စာရင်းထဲမှာ မပါသေးပါ။ Channel တွေက link နဲ့ တိုက်စစ်ပါ။" };
+  }
+  if (tiplabIsLookalike(n.host, n.path)) {
+    return { status: "notofficial", title: "⛔ တရားဝင် မဟုတ်ပါ — အတုဖြစ်နိုင်ပါတယ်", detail: "ဒီ link က TIP Lab နာမည်နဲ့ ဆင်တူအောင် လုပ်ထားပေမယ့် တရားဝင် domain (tiplabmm.github.io) မဟုတ်ပါ။ မနှိပ်ပါနဲ့၊ password မထည့်ပါနဲ့။ Telegram/Facebook ကနေ အကြောင်းကြားပေးပါ။" };
+  }
+  return { status: "unknown", title: "⚠ မသိရသေးသော Link", detail: "ဒီ link က TIP Lab တရားဝင် စာရင်းထဲမှာ မပါပါ။ TIP Lab link ဖြစ်တယ်လို့ ပြောလာရင် သတိထားပြီး channel တွေက link နဲ့ တိုက်စစ်ပါ။" };
+}
+</script>
+
+<script>
+"use strict";
+(function () {
+  var sites = TIPLAB_REGISTRY.slice(0, 6);
+  var channels = TIPLAB_REGISTRY.slice(6);
+  function render(el, items, start) {
+    var html = "";
+    items.forEach(function (r, i) {
+      html += '<div class="reg-item"><div class="reg-num">' + (start + i) + '</div><div>' +
+        '<span class="name">' + r.name + '</span><span class="tag">Official</span><br>' +
+        '<a href="' + r.url + '">' + r.url + '</a></div></div>';
+    });
+    document.getElementById(el).innerHTML = html;
+  }
+  render("siteList", sites, 1);
+  render("channelList", channels, 1);
+
+  var input = document.getElementById("urlInput");
+  var btn = document.getElementById("verifyBtn");
+  var box = document.getElementById("result");
+  function run() {
+    var v = tiplabVerify(input.value);
+    box.className = v.status;
+    box.innerHTML = '<div class="big">' + v.title + '</div><div>' + v.detail + '</div>';
+  }
+  btn.addEventListener("click", run);
+  input.addEventListener("keydown", function (e) { if (e.key === "Enter") run(); });
+})();
+</script>
+</body>
+</html>
