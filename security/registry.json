@@ -1,1 +1,130 @@
-{"channels":[{"id":"youtube","name_en":"YouTube @TIPLab_mm","name_mm":"YouTube Channel","repo":null,"status":"official","type":"channel","url":"https://www.youtube.com/@TIPLab_mm"},{"id":"tiktok","name_en":"TikTok @tiplab_mm","name_mm":"TikTok","repo":null,"status":"official","type":"channel","url":"https://www.tiktok.com/@tiplab_mm"},{"id":"facebook","name_en":"Facebook TIP Lab.mm","name_mm":"Facebook Page","repo":null,"status":"official","type":"channel","url":"https://www.facebook.com/profile.php?id=61595366676123"},{"id":"telegram-channel","name_en":"Telegram @tiplabmm","name_mm":"Telegram Channel","repo":null,"status":"official","type":"channel","url":"https://t.me/tiplabmm"},{"id":"telegram-bot","name_en":"Telegram Bot @tiplab_mm_bot","name_mm":"Telegram Bot (အခမဲ့ file/link ရယူရန်)","repo":null,"status":"official","type":"channel","url":"https://t.me/tiplab_mm_bot"}],"notes_mm":"ဤစာရင်းတွင်မပါသော link သည် TIP Lab တရားဝင် link ဖြစ်ကြောင်း အာမမခံနိုင်ပါ။ သံသယရှိပါက Telegram Channel နှင့် Facebook Page မှ link များနှင့် တိုက်စစ်ပါ။","official_domain":"tiplabmm.github.io","registry_version":"1.0","security_center_url":"https://tiplabmm.github.io/security/","sites":[{"id":"hub","name_en":"TIP Lab Hub","name_mm":"TIP Lab ပင်မစာမျက်နှာ (Hub)","repo":"tiplabmm/tiplabmm.github.io","status":"official","type":"website","url":"https://tiplabmm.github.io/"},{"id":"e-invitations","name_en":"E-Invitations Editor","name_mm":"ဖိတ်စာ အလွယ်လုပ်ရန် (E-Invitations Editor)","repo":"tiplabmm/e-invitations","status":"official","type":"tool","url":"https://tiplabmm.github.io/e-invitations/editor.html"},{"id":"myanmar-astrology","name_en":"Myanmar Astrology Calculator","name_mm":"မြန်မာဗေဒင် တွက်ရန် (Myanmar Astrology)","repo":"tiplabmm/myanmar-astrology","status":"official","type":"tool","url":"https://tiplabmm.github.io/myanmar-astrology/"},{"id":"greeting-card-maker","name_en":"Greeting Card Maker","name_mm":"Card အလွယ်လုပ်ရန် (Greeting Card Maker)","repo":"tiplabmm/greeting-card-maker","status":"official","type":"tool","url":"https://tiplabmm.github.io/greeting-card-maker/"},{"id":"cv-maker","name_en":"CV Maker","name_mm":"CV အလွယ်လုပ်ရန် (CV Maker)","repo":"tiplabmm/cv-maker","status":"official","type":"tool","url":"https://tiplabmm.github.io/cv-maker/"},{"id":"security-center","name_en":"TIP Lab Official Security Center","name_mm":"TIP Lab Official Security Center","repo":"tiplabmm/tiplabmm.github.io (security/ folder)","status":"official","type":"security","url":"https://tiplabmm.github.io/security/"}],"system":"TIP Lab Official Web Security & Brand Protection System","updated":"2026-12-26"}
+{
+  "channels": [
+    {
+      "id": "youtube",
+      "name_en": "YouTube @TIPLab_mm",
+      "name_mm": "YouTube Channel",
+      "repo": null,
+      "status": "official",
+      "type": "channel",
+      "url": "https://www.youtube.com/@TIPLab_mm"
+    },
+    {
+      "id": "tiktok",
+      "name_en": "TikTok @tiplab_mm",
+      "name_mm": "TikTok",
+      "repo": null,
+      "status": "official",
+      "type": "channel",
+      "url": "https://www.tiktok.com/@tiplab_mm"
+    },
+    {
+      "id": "facebook",
+      "name_en": "Facebook TIP Lab.mm",
+      "name_mm": "Facebook Page",
+      "repo": null,
+      "status": "official",
+      "type": "channel",
+      "url": "https://www.facebook.com/profile.php?id=61595366676123"
+    },
+    {
+      "id": "telegram-channel",
+      "name_en": "Telegram @tiplabmm",
+      "name_mm": "Telegram Channel",
+      "repo": null,
+      "status": "official",
+      "type": "channel",
+      "url": "https://t.me/tiplabmm"
+    },
+    {
+      "id": "telegram-bot",
+      "name_en": "Telegram Bot @tiplab_mm_bot",
+      "name_mm": "Telegram Bot (အခမဲ့ file/link ရယူရန်)",
+      "repo": null,
+      "status": "official",
+      "type": "channel",
+      "url": "https://t.me/tiplab_mm_bot"
+    }
+  ],
+  "notes_mm": "ဤစာရင်းတွင်မပါသော link သည် TIP Lab တရားဝင် link ဖြစ်ကြောင်း အာမမခံနိုင်ပါ။ သံသယရှိပါက Telegram Channel နှင့် Facebook Page မှ link များနှင့် တိုက်စစ်ပါ။",
+  "official_domain": "tiplabmm.github.io",
+  "registry_version": "1.1",
+  "security_center_url": "https://tiplabmm.github.io/security/",
+  "sites": [
+    {
+      "id": "hub",
+      "name_en": "TIP Lab Hub",
+      "name_mm": "TIP Lab ပင်မစာမျက်နှာ (Hub)",
+      "repo": "tiplabmm/tiplabmm.github.io",
+      "status": "official",
+      "type": "website",
+      "url": "https://tiplabmm.github.io/"
+    },
+    {
+      "id": "e-invitations",
+      "name_en": "E-Invitations Editor",
+      "name_mm": "ဖိတ်စာ အလွယ်လုပ်ရန် (E-Invitations Editor)",
+      "repo": "tiplabmm/e-invitations",
+      "status": "official",
+      "type": "tool",
+      "url": "https://tiplabmm.github.io/e-invitations/editor.html"
+    },
+    {
+      "id": "myanmar-astrology",
+      "name_en": "Myanmar Astrology Calculator",
+      "name_mm": "မြန်မာဗေဒင် တွက်ရန် (Myanmar Astrology)",
+      "repo": "tiplabmm/myanmar-astrology",
+      "status": "official",
+      "type": "tool",
+      "url": "https://tiplabmm.github.io/myanmar-astrology/"
+    },
+    {
+      "id": "greeting-card-maker",
+      "name_en": "Greeting Card Maker",
+      "name_mm": "Card အလွယ်လုပ်ရန် (Greeting Card Maker)",
+      "repo": "tiplabmm/greeting-card-maker",
+      "status": "official",
+      "type": "tool",
+      "url": "https://tiplabmm.github.io/greeting-card-maker/"
+    },
+    {
+      "id": "cv-maker",
+      "name_en": "CV Maker",
+      "name_mm": "CV အလွယ်လုပ်ရန် (CV Maker)",
+      "repo": "tiplabmm/cv-maker",
+      "status": "official",
+      "type": "tool",
+      "url": "https://tiplabmm.github.io/cv-maker/"
+    },
+    {
+      "id": "security-center",
+      "name_en": "TIP Lab Official Security Center",
+      "name_mm": "TIP Lab Official Security Center",
+      "repo": "tiplabmm/tiplabmm.github.io (security/ folder)",
+      "status": "official",
+      "type": "security",
+      "url": "https://tiplabmm.github.io/security/"
+    },
+    {
+      "id": "privacy-policy",
+      "name_en": "Privacy Policy",
+      "name_mm": "ကိုယ်ရေးအချက်အလက် မူဝါဒ (Privacy Policy)",
+      "repo": "tiplabmm/tiplabmm.github.io",
+      "status": "official",
+      "type": "policy",
+      "url": "https://tiplabmm.github.io/privacy-policy.html"
+    },
+    {
+      "id": "e-invitations-guide",
+      "name_en": "E-Invitations User Guide",
+      "name_mm": "ဖိတ်စာ အသုံးပြုပုံ လမ်းညွှန် (User Guide)",
+      "repo": "tiplabmm/e-invitations",
+      "status": "official",
+      "type": "guide",
+      "url": "https://tiplabmm.github.io/e-invitations/guide.html"
+    }
+  ],
+  "system": "TIP Lab Official Web Security & Brand Protection System",
+  "updated": "2026-12-26",
+  "counts_note_mm": "Public site/tool ၅ ခု (Hub + tool ၄ ခု) + Security Center ၁ ခု + Privacy Policy ၁ ခု + ဖိတ်စာ လမ်းညွှန် ၁ ခု = စာရင်းဝင် စာမျက်နှာ ၈ ခု၊ တရားဝင် channel ၅ ခု ဖြစ်ပါသည်။"
+}

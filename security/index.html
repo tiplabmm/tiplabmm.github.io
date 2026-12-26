@@ -70,7 +70,7 @@ code{background:#eef2fa;border-radius:6px;padding:1px 6px;font-family:ui-monospa
 
 <section id="registry">
   <h2>၂။ တရားဝင် Website စာရင်း (Official Registry)</h2>
-  <p>TIP Lab ရဲ့ တရားဝင် website တွေက အောက်ပါ ၅ ခုသာ ဖြစ်ပါတယ်။ အားလုံး <code>tiplabmm.github.io</code> domain အောက်မှာပဲ ရှိပါတယ်။</p>
+  <p>TIP Lab ရဲ့ တရားဝင် စာမျက်နှာများမှာ public site/tool ၅ ခု (Hub + tool ၄ ခု)၊ Security Center၊ Privacy Policy နှင့် ဖိတ်စာ လမ်းညွှန် စုစုပေါင်း ၈ ခု ဖြစ်ပါတယ်။ အားလုံး <code>tiplabmm.github.io</code> domain အောက်မှာပဲ ရှိပါတယ်။</p>
   <div id="siteList"></div>
   <h3>တရားဝင် Channel များ</h3>
   <div id="channelList"></div>
@@ -113,7 +113,7 @@ code{background:#eef2fa;border-radius:6px;padding:1px 6px;font-family:ui-monospa
     <li>အခမဲ့ file/link တွေကို Telegram bot <strong>@tiplab_mm_bot</strong> ကနေသာ ပေးပါတယ်။ တခြားနေရာက ငွေတောင်းရင် အတုဖြစ်ပါတယ်။</li>
     <li>ဒီစာမျက်နှာက တရားဝင် link စာရင်းရဲ့ ဗဟိုမှတ်တမ်း (Central Source of Truth) ဖြစ်ပါတယ်။ Website အသစ်ထွက်တိုင်း ဒီစာရင်းထဲ ထည့်သွင်းပါမယ်။</li>
   </ul>
-  <p class="small">Registry version 1.0 · နောက်ဆုံးပြင်ဆင်သည့်ရက် — 2026-12-26 · စက်ဖတ်နိုင်သော စာရင်း — <a href="registry.json">registry.json</a></p>
+  <p class="small">Registry version 1.1 · နောက်ဆုံးပြင်ဆင်သည့်ရက် — 2026-12-26 · စက်ဖတ်နိုင်သော စာရင်း — <a href="registry.json">registry.json</a></p>
 </section>
 
 </main>
@@ -129,6 +129,8 @@ var TIPLAB_REGISTRY = [
   { name: "Card အလွယ်လုပ်ရန် (Greeting Card Maker)", url: "https://tiplabmm.github.io/greeting-card-maker/", host: "tiplabmm.github.io", pathPrefix: "/greeting-card-maker/" },
   { name: "CV အလွယ်လုပ်ရန် (CV Maker)", url: "https://tiplabmm.github.io/cv-maker/", host: "tiplabmm.github.io", pathPrefix: "/cv-maker/" },
   { name: "TIP Lab Official Security Center", url: "https://tiplabmm.github.io/security/", host: "tiplabmm.github.io", pathPrefix: "/security/" },
+  { name: "ကိုယ်ရေးအချက်အလက် မူဝါဒ (Privacy Policy)", url: "https://tiplabmm.github.io/privacy-policy.html", host: "tiplabmm.github.io", pathPrefix: "/privacy-policy.html" },
+  { name: "ဖိတ်စာ အသုံးပြုပုံ လမ်းညွှန် (E-Invitations User Guide)", url: "https://tiplabmm.github.io/e-invitations/guide.html", host: "tiplabmm.github.io", pathPrefix: "/e-invitations/guide.html" },
   { name: "YouTube @TIPLab_mm", url: "https://www.youtube.com/@TIPLab_mm", host: "youtube.com", pathPrefix: "/@tiplab_mm" },
   { name: "TikTok @tiplab_mm", url: "https://www.tiktok.com/@tiplab_mm", host: "tiktok.com", pathPrefix: "/@tiplab_mm" },
   { name: "Facebook TIP Lab.mm", url: "https://www.facebook.com/profile.php?id=61595366676123", host: "facebook.com", pathPrefix: "/profile.php", queryId: "61595366676123" },
@@ -191,8 +193,8 @@ function tiplabVerify(raw) {
 <script>
 "use strict";
 (function () {
-  var sites = TIPLAB_REGISTRY.slice(0, 6);
-  var channels = TIPLAB_REGISTRY.slice(6);
+  var sites = TIPLAB_REGISTRY.slice(0, 8);
+  var channels = TIPLAB_REGISTRY.slice(8);
   function render(el, items, start) {
     var html = "";
     items.forEach(function (r, i) {
